@@ -1,0 +1,13 @@
+requests
+pandas
+os
+pandas
+numpy
+matplotlib
+seaborn
+statsmodels
+scikit-learn
+jupyter
+sklearn
+xgboost
+shap

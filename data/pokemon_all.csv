@@ -1,0 +1,1026 @@
+id,name,hp,attack,defense,special-attack,special-defense,speed,type1,type2,height,weight,abilities,base_experience,generation,capture_rate,growth_rate,color,is_legendary,is_mythical
+1,bulbasaur,45,49,49,65,65,45,grass,poison,7,69,"overgrow, chlorophyll",64,generation-i,45,medium-slow,green,False,False
+2,ivysaur,60,62,63,80,80,60,grass,poison,10,130,"overgrow, chlorophyll",142,generation-i,45,medium-slow,green,False,False
+3,venusaur,80,82,83,100,100,80,grass,poison,20,1000,"overgrow, chlorophyll",236,generation-i,45,medium-slow,green,False,False
+4,charmander,39,52,43,60,50,65,fire,,6,85,"blaze, solar-power",62,generation-i,45,medium-slow,red,False,False
+5,charmeleon,58,64,58,80,65,80,fire,,11,190,"blaze, solar-power",142,generation-i,45,medium-slow,red,False,False
+6,charizard,78,84,78,109,85,100,fire,flying,17,905,"blaze, solar-power",240,generation-i,45,medium-slow,red,False,False
+7,squirtle,44,48,65,50,64,43,water,,5,90,"torrent, rain-dish",63,generation-i,45,medium-slow,blue,False,False
+8,wartortle,59,63,80,65,80,58,water,,10,225,"torrent, rain-dish",142,generation-i,45,medium-slow,blue,False,False
+9,blastoise,79,83,100,85,105,78,water,,16,855,"torrent, rain-dish",239,generation-i,45,medium-slow,blue,False,False
+10,caterpie,45,30,35,20,20,45,bug,,3,29,"shield-dust, run-away",39,generation-i,255,medium,green,False,False
+11,metapod,50,20,55,25,25,30,bug,,7,99,shed-skin,72,generation-i,120,medium,green,False,False
+12,butterfree,60,45,50,90,80,70,bug,flying,11,320,"compound-eyes, tinted-lens",178,generation-i,45,medium,white,False,False
+13,weedle,40,35,30,20,20,50,bug,poison,3,32,"shield-dust, run-away",39,generation-i,255,medium,brown,False,False
+14,kakuna,45,25,50,25,25,35,bug,poison,6,100,shed-skin,72,generation-i,120,medium,yellow,False,False
+15,beedrill,65,90,40,45,80,75,bug,poison,10,295,"swarm, sniper",178,generation-i,45,medium,yellow,False,False
+16,pidgey,40,45,40,35,35,56,normal,flying,3,18,"keen-eye, tangled-feet, big-pecks",50,generation-i,255,medium-slow,brown,False,False
+17,pidgeotto,63,60,55,50,50,71,normal,flying,11,300,"keen-eye, tangled-feet, big-pecks",122,generation-i,120,medium-slow,brown,False,False
+18,pidgeot,83,80,75,70,70,101,normal,flying,15,395,"keen-eye, tangled-feet, big-pecks",216,generation-i,45,medium-slow,brown,False,False
+19,rattata,30,56,35,25,35,72,normal,,3,35,"run-away, guts, hustle",51,generation-i,255,medium,purple,False,False
+20,raticate,55,81,60,50,70,97,normal,,7,185,"run-away, guts, hustle",145,generation-i,127,medium,brown,False,False
+21,spearow,40,60,30,31,31,70,normal,flying,3,20,"keen-eye, sniper",52,generation-i,255,medium,brown,False,False
+22,fearow,65,90,65,61,61,100,normal,flying,12,380,"keen-eye, sniper",155,generation-i,90,medium,brown,False,False
+23,ekans,35,60,44,40,54,55,poison,,20,69,"intimidate, shed-skin, unnerve",58,generation-i,255,medium,purple,False,False
+24,arbok,60,95,69,65,79,80,poison,,35,650,"intimidate, shed-skin, unnerve",157,generation-i,90,medium,purple,False,False
+25,pikachu,35,55,40,50,50,90,electric,,4,60,"static, lightning-rod",112,generation-i,190,medium,yellow,False,False
+26,raichu,60,90,55,90,80,110,electric,,8,300,"static, lightning-rod",218,generation-i,75,medium,yellow,False,False
+27,sandshrew,50,75,85,20,30,40,ground,,6,120,"sand-veil, sand-rush",60,generation-i,255,medium,yellow,False,False
+28,sandslash,75,100,110,45,55,65,ground,,10,295,"sand-veil, sand-rush",158,generation-i,90,medium,yellow,False,False
+29,nidoran-f,55,47,52,40,40,41,poison,,4,70,"poison-point, rivalry, hustle",55,generation-i,235,medium-slow,blue,False,False
+30,nidorina,70,62,67,55,55,56,poison,,8,200,"poison-point, rivalry, hustle",128,generation-i,120,medium-slow,blue,False,False
+31,nidoqueen,90,92,87,75,85,76,poison,ground,13,600,"poison-point, rivalry, sheer-force",227,generation-i,45,medium-slow,blue,False,False
+32,nidoran-m,46,57,40,40,40,50,poison,,5,90,"poison-point, rivalry, hustle",55,generation-i,235,medium-slow,purple,False,False
+33,nidorino,61,72,57,55,55,65,poison,,9,195,"poison-point, rivalry, hustle",128,generation-i,120,medium-slow,purple,False,False
+34,nidoking,81,102,77,85,75,85,poison,ground,14,620,"poison-point, rivalry, sheer-force",227,generation-i,45,medium-slow,purple,False,False
+35,clefairy,70,45,48,60,65,35,fairy,,6,75,"cute-charm, magic-guard, friend-guard",113,generation-i,150,fast,pink,False,False
+36,clefable,95,70,73,95,90,60,fairy,,13,400,"cute-charm, magic-guard, unaware",217,generation-i,25,fast,pink,False,False
+37,vulpix,38,41,40,50,65,65,fire,,6,99,"flash-fire, drought",60,generation-i,190,medium,brown,False,False
+38,ninetales,73,76,75,81,100,100,fire,,11,199,"flash-fire, drought",177,generation-i,75,medium,yellow,False,False
+39,jigglypuff,115,45,20,45,25,20,normal,fairy,5,55,"cute-charm, competitive, friend-guard",95,generation-i,170,fast,pink,False,False
+40,wigglytuff,140,70,45,85,50,45,normal,fairy,10,120,"cute-charm, competitive, frisk",196,generation-i,50,fast,pink,False,False
+41,zubat,40,45,35,30,40,55,poison,flying,8,75,"inner-focus, infiltrator",49,generation-i,255,medium,purple,False,False
+42,golbat,75,80,70,65,75,90,poison,flying,16,550,"inner-focus, infiltrator",159,generation-i,90,medium,purple,False,False
+43,oddish,45,50,55,75,65,30,grass,poison,5,54,"chlorophyll, run-away",64,generation-i,255,medium-slow,blue,False,False
+44,gloom,60,65,70,85,75,40,grass,poison,8,86,"chlorophyll, stench",138,generation-i,120,medium-slow,blue,False,False
+45,vileplume,75,80,85,110,90,50,grass,poison,12,186,"chlorophyll, effect-spore",221,generation-i,45,medium-slow,red,False,False
+46,paras,35,70,55,45,55,25,bug,grass,3,54,"effect-spore, dry-skin, damp",57,generation-i,190,medium,red,False,False
+47,parasect,60,95,80,60,80,30,bug,grass,10,295,"effect-spore, dry-skin, damp",142,generation-i,75,medium,red,False,False
+48,venonat,60,55,50,40,55,45,bug,poison,10,300,"compound-eyes, tinted-lens, run-away",61,generation-i,190,medium,purple,False,False
+49,venomoth,70,65,60,90,75,90,bug,poison,15,125,"shield-dust, tinted-lens, wonder-skin",158,generation-i,75,medium,purple,False,False
+50,diglett,10,55,25,35,45,95,ground,,2,8,"sand-veil, arena-trap, sand-force",53,generation-i,255,medium,brown,False,False
+51,dugtrio,35,100,50,50,70,120,ground,,7,333,"sand-veil, arena-trap, sand-force",149,generation-i,50,medium,brown,False,False
+52,meowth,40,45,35,40,40,90,normal,,4,42,"pickup, technician, unnerve",58,generation-i,255,medium,yellow,False,False
+53,persian,65,70,60,65,65,115,normal,,10,320,"limber, technician, unnerve",154,generation-i,90,medium,yellow,False,False
+54,psyduck,50,52,48,65,50,55,water,,8,196,"damp, cloud-nine, swift-swim",64,generation-i,190,medium,yellow,False,False
+55,golduck,80,82,78,95,80,85,water,,17,766,"damp, cloud-nine, swift-swim",175,generation-i,75,medium,blue,False,False
+56,mankey,40,80,35,35,45,70,fighting,,5,280,"vital-spirit, anger-point, defiant",61,generation-i,190,medium,brown,False,False
+57,primeape,65,105,60,60,70,95,fighting,,10,320,"vital-spirit, anger-point, defiant",159,generation-i,75,medium,brown,False,False
+58,growlithe,55,70,45,70,50,60,fire,,7,190,"intimidate, flash-fire, justified",70,generation-i,190,slow,brown,False,False
+59,arcanine,90,110,80,100,80,95,fire,,19,1550,"intimidate, flash-fire, justified",194,generation-i,75,slow,brown,False,False
+60,poliwag,40,50,40,40,40,90,water,,6,124,"water-absorb, damp, swift-swim",60,generation-i,255,medium-slow,blue,False,False
+61,poliwhirl,65,65,65,50,50,90,water,,10,200,"water-absorb, damp, swift-swim",135,generation-i,120,medium-slow,blue,False,False
+62,poliwrath,90,95,95,70,90,70,water,fighting,13,540,"water-absorb, damp, swift-swim",230,generation-i,45,medium-slow,blue,False,False
+63,abra,25,20,15,105,55,90,psychic,,9,195,"synchronize, inner-focus, magic-guard",62,generation-i,200,medium-slow,brown,False,False
+64,kadabra,40,35,30,120,70,105,psychic,,13,565,"synchronize, inner-focus, magic-guard",140,generation-i,100,medium-slow,brown,False,False
+65,alakazam,55,50,45,135,95,120,psychic,,15,480,"synchronize, inner-focus, magic-guard",225,generation-i,50,medium-slow,brown,False,False
+66,machop,70,80,50,35,35,35,fighting,,8,195,"guts, no-guard, steadfast",61,generation-i,180,medium-slow,gray,False,False
+67,machoke,80,100,70,50,60,45,fighting,,15,705,"guts, no-guard, steadfast",142,generation-i,90,medium-slow,gray,False,False
+68,machamp,90,130,80,65,85,55,fighting,,16,1300,"guts, no-guard, steadfast",227,generation-i,45,medium-slow,gray,False,False
+69,bellsprout,50,75,35,70,30,40,grass,poison,7,40,"chlorophyll, gluttony",60,generation-i,255,medium-slow,green,False,False
+70,weepinbell,65,90,50,85,45,55,grass,poison,10,64,"chlorophyll, gluttony",137,generation-i,120,medium-slow,green,False,False
+71,victreebel,80,105,65,100,70,70,grass,poison,17,155,"chlorophyll, gluttony",221,generation-i,45,medium-slow,green,False,False
+72,tentacool,40,40,35,50,100,70,water,poison,9,455,"clear-body, liquid-ooze, rain-dish",67,generation-i,190,slow,blue,False,False
+73,tentacruel,80,70,65,80,120,100,water,poison,16,550,"clear-body, liquid-ooze, rain-dish",180,generation-i,60,slow,blue,False,False
+74,geodude,40,80,100,30,30,20,rock,ground,4,200,"rock-head, sturdy, sand-veil",60,generation-i,255,medium-slow,brown,False,False
+75,graveler,55,95,115,45,45,35,rock,ground,10,1050,"rock-head, sturdy, sand-veil",137,generation-i,120,medium-slow,brown,False,False
+76,golem,80,120,130,55,65,45,rock,ground,14,3000,"rock-head, sturdy, sand-veil",223,generation-i,45,medium-slow,brown,False,False
+77,ponyta,50,85,55,65,65,90,fire,,10,300,"run-away, flash-fire, flame-body",82,generation-i,190,medium,yellow,False,False
+78,rapidash,65,100,70,80,80,105,fire,,17,950,"run-away, flash-fire, flame-body",175,generation-i,60,medium,yellow,False,False
+79,slowpoke,90,65,65,40,40,15,water,psychic,12,360,"oblivious, own-tempo, regenerator",63,generation-i,190,medium,pink,False,False
+80,slowbro,95,75,110,100,80,30,water,psychic,16,785,"oblivious, own-tempo, regenerator",172,generation-i,75,medium,pink,False,False
+81,magnemite,25,35,70,95,55,45,electric,steel,3,60,"magnet-pull, sturdy, analytic",65,generation-i,190,medium,gray,False,False
+82,magneton,50,60,95,120,70,70,electric,steel,10,600,"magnet-pull, sturdy, analytic",163,generation-i,60,medium,gray,False,False
+83,farfetchd,52,90,55,58,62,60,normal,flying,8,150,"keen-eye, inner-focus, defiant",132,generation-i,45,medium,brown,False,False
+84,doduo,35,85,45,35,35,75,normal,flying,14,392,"run-away, early-bird, tangled-feet",62,generation-i,190,medium,brown,False,False
+85,dodrio,60,110,70,60,60,110,normal,flying,18,852,"run-away, early-bird, tangled-feet",165,generation-i,45,medium,brown,False,False
+86,seel,65,45,55,45,70,45,water,,11,900,"thick-fat, hydration, ice-body",65,generation-i,190,medium,white,False,False
+87,dewgong,90,70,80,70,95,70,water,ice,17,1200,"thick-fat, hydration, ice-body",166,generation-i,75,medium,white,False,False
+88,grimer,80,80,50,40,50,25,poison,,9,300,"stench, sticky-hold, poison-touch",65,generation-i,190,medium,purple,False,False
+89,muk,105,105,75,65,100,50,poison,,12,300,"stench, sticky-hold, poison-touch",175,generation-i,75,medium,purple,False,False
+90,shellder,30,65,100,45,25,40,water,,3,40,"shell-armor, skill-link, overcoat",61,generation-i,190,slow,purple,False,False
+91,cloyster,50,95,180,85,45,70,water,ice,15,1325,"shell-armor, skill-link, overcoat",184,generation-i,60,slow,purple,False,False
+92,gastly,30,35,30,100,35,80,ghost,poison,13,1,levitate,62,generation-i,190,medium-slow,purple,False,False
+93,haunter,45,50,45,115,55,95,ghost,poison,16,1,levitate,142,generation-i,90,medium-slow,purple,False,False
+94,gengar,60,65,60,130,75,110,ghost,poison,15,405,cursed-body,225,generation-i,45,medium-slow,purple,False,False
+95,onix,35,45,160,30,45,70,rock,ground,88,2100,"rock-head, sturdy, weak-armor",77,generation-i,45,medium,gray,False,False
+96,drowzee,60,48,45,43,90,42,psychic,,10,324,"insomnia, forewarn, inner-focus",66,generation-i,190,medium,yellow,False,False
+97,hypno,85,73,70,73,115,67,psychic,,16,756,"insomnia, forewarn, inner-focus",169,generation-i,75,medium,yellow,False,False
+98,krabby,30,105,90,25,25,50,water,,4,65,"hyper-cutter, shell-armor, sheer-force",65,generation-i,225,medium,red,False,False
+99,kingler,55,130,115,50,50,75,water,,13,600,"hyper-cutter, shell-armor, sheer-force",166,generation-i,60,medium,red,False,False
+100,voltorb,40,30,50,55,55,100,electric,,5,104,"soundproof, static, aftermath",66,generation-i,190,medium,red,False,False
+101,electrode,60,50,70,80,80,150,electric,,12,666,"soundproof, static, aftermath",172,generation-i,60,medium,red,False,False
+102,exeggcute,60,40,80,60,45,40,grass,psychic,4,25,"chlorophyll, harvest",65,generation-i,90,slow,pink,False,False
+103,exeggutor,95,95,85,125,75,55,grass,psychic,20,1200,"chlorophyll, harvest",186,generation-i,45,slow,yellow,False,False
+104,cubone,50,50,95,40,50,35,ground,,4,65,"rock-head, lightning-rod, battle-armor",64,generation-i,190,medium,brown,False,False
+105,marowak,60,80,110,50,80,45,ground,,10,450,"rock-head, lightning-rod, battle-armor",149,generation-i,75,medium,brown,False,False
+106,hitmonlee,50,120,53,35,110,87,fighting,,15,498,"limber, reckless, unburden",159,generation-i,45,medium,brown,False,False
+107,hitmonchan,50,105,79,35,110,76,fighting,,14,502,"keen-eye, iron-fist, inner-focus",159,generation-i,45,medium,brown,False,False
+108,lickitung,90,55,75,60,75,30,normal,,12,655,"own-tempo, oblivious, cloud-nine",77,generation-i,45,medium,pink,False,False
+109,koffing,40,65,95,60,45,35,poison,,6,10,"levitate, neutralizing-gas, stench",68,generation-i,190,medium,purple,False,False
+110,weezing,65,90,120,85,70,60,poison,,12,95,"levitate, neutralizing-gas, stench",172,generation-i,60,medium,purple,False,False
+111,rhyhorn,80,85,95,30,30,25,ground,rock,10,1150,"lightning-rod, rock-head, reckless",69,generation-i,120,slow,gray,False,False
+112,rhydon,105,130,120,45,45,40,ground,rock,19,1200,"lightning-rod, rock-head, reckless",170,generation-i,60,slow,gray,False,False
+113,chansey,250,5,5,35,105,50,normal,,11,346,"natural-cure, serene-grace, healer",395,generation-i,30,fast,pink,False,False
+114,tangela,65,55,115,100,40,60,grass,,10,350,"chlorophyll, leaf-guard, regenerator",87,generation-i,45,medium,blue,False,False
+115,kangaskhan,105,95,80,40,80,90,normal,,22,800,"early-bird, scrappy, inner-focus",172,generation-i,45,medium,brown,False,False
+116,horsea,30,40,70,70,25,60,water,,4,80,"swift-swim, sniper, damp",59,generation-i,225,medium,blue,False,False
+117,seadra,55,65,95,95,45,85,water,,12,250,"poison-point, sniper, damp",154,generation-i,75,medium,blue,False,False
+118,goldeen,45,67,60,35,50,63,water,,6,150,"swift-swim, water-veil, lightning-rod",64,generation-i,225,medium,red,False,False
+119,seaking,80,92,65,65,80,68,water,,13,390,"swift-swim, water-veil, lightning-rod",158,generation-i,60,medium,red,False,False
+120,staryu,30,45,55,70,55,85,water,,8,345,"illuminate, natural-cure, analytic",68,generation-i,225,slow,brown,False,False
+121,starmie,60,75,85,100,85,115,water,psychic,11,800,"illuminate, natural-cure, analytic",182,generation-i,60,slow,purple,False,False
+122,mr-mime,40,45,65,100,120,90,psychic,fairy,13,545,"soundproof, filter, technician",161,generation-i,45,medium,pink,False,False
+123,scyther,70,110,80,55,80,105,bug,flying,15,560,"swarm, technician, steadfast",100,generation-i,45,medium,green,False,False
+124,jynx,65,50,35,115,95,95,ice,psychic,14,406,"oblivious, forewarn, dry-skin",159,generation-i,45,medium,red,False,False
+125,electabuzz,65,83,57,95,85,105,electric,,11,300,"static, vital-spirit",172,generation-i,45,medium,yellow,False,False
+126,magmar,65,95,57,100,85,93,fire,,13,445,"flame-body, vital-spirit",173,generation-i,45,medium,red,False,False
+127,pinsir,65,125,100,55,70,85,bug,,15,550,"hyper-cutter, mold-breaker, moxie",175,generation-i,45,slow,brown,False,False
+128,tauros,75,100,95,40,70,110,normal,,14,884,"intimidate, anger-point, sheer-force",172,generation-i,45,slow,brown,False,False
+129,magikarp,20,10,55,15,20,80,water,,9,100,"swift-swim, rattled",40,generation-i,255,slow,red,False,False
+130,gyarados,95,125,79,60,100,81,water,flying,65,2350,"intimidate, moxie",189,generation-i,45,slow,blue,False,False
+131,lapras,130,85,80,85,95,60,water,ice,25,2200,"water-absorb, shell-armor, hydration",187,generation-i,45,slow,blue,False,False
+132,ditto,48,48,48,48,48,48,normal,,3,40,"limber, imposter",101,generation-i,35,medium,purple,False,False
+133,eevee,55,55,50,45,65,55,normal,,3,65,"run-away, adaptability, anticipation",65,generation-i,45,medium,brown,False,False
+134,vaporeon,130,65,60,110,95,65,water,,10,290,"water-absorb, hydration",184,generation-i,45,medium,blue,False,False
+135,jolteon,65,65,60,110,95,130,electric,,8,245,"volt-absorb, quick-feet",184,generation-i,45,medium,yellow,False,False
+136,flareon,65,130,60,95,110,65,fire,,9,250,"flash-fire, guts",184,generation-i,45,medium,red,False,False
+137,porygon,65,60,70,85,75,40,normal,,8,365,"trace, download, analytic",79,generation-i,45,medium,pink,False,False
+138,omanyte,35,40,100,90,55,35,rock,water,4,75,"swift-swim, shell-armor, weak-armor",71,generation-i,45,medium,blue,False,False
+139,omastar,70,60,125,115,70,55,rock,water,10,350,"swift-swim, shell-armor, weak-armor",173,generation-i,45,medium,blue,False,False
+140,kabuto,30,80,90,55,45,55,rock,water,5,115,"swift-swim, battle-armor, weak-armor",71,generation-i,45,medium,brown,False,False
+141,kabutops,60,115,105,65,70,80,rock,water,13,405,"swift-swim, battle-armor, weak-armor",173,generation-i,45,medium,brown,False,False
+142,aerodactyl,80,105,65,60,75,130,rock,flying,18,590,"rock-head, pressure, unnerve",180,generation-i,45,slow,purple,False,False
+143,snorlax,160,110,65,65,110,30,normal,,21,4600,"immunity, thick-fat, gluttony",189,generation-i,25,slow,black,False,False
+144,articuno,90,85,100,95,125,85,ice,flying,17,554,"pressure, snow-cloak",261,generation-i,3,slow,blue,True,False
+145,zapdos,90,90,85,125,90,100,electric,flying,16,526,"pressure, static",261,generation-i,3,slow,yellow,True,False
+146,moltres,90,100,90,125,85,90,fire,flying,20,600,"pressure, flame-body",261,generation-i,3,slow,yellow,True,False
+147,dratini,41,64,45,50,50,50,dragon,,18,33,"shed-skin, marvel-scale",60,generation-i,45,slow,blue,False,False
+148,dragonair,61,84,65,70,70,70,dragon,,40,165,"shed-skin, marvel-scale",147,generation-i,45,slow,blue,False,False
+149,dragonite,91,134,95,100,100,80,dragon,flying,22,2100,"inner-focus, multiscale",270,generation-i,45,slow,brown,False,False
+150,mewtwo,106,110,90,154,90,130,psychic,,20,1220,"pressure, unnerve",306,generation-i,3,slow,purple,True,False
+151,mew,100,100,100,100,100,100,psychic,,4,40,synchronize,270,generation-i,45,medium-slow,pink,False,True
+152,chikorita,45,49,65,49,65,45,grass,,9,64,"overgrow, leaf-guard",64,generation-ii,45,medium-slow,green,False,False
+153,bayleef,60,62,80,63,80,60,grass,,12,158,"overgrow, leaf-guard",142,generation-ii,45,medium-slow,green,False,False
+154,meganium,80,82,100,83,100,80,grass,,18,1005,"overgrow, leaf-guard",236,generation-ii,45,medium-slow,green,False,False
+155,cyndaquil,39,52,43,60,50,65,fire,,5,79,"blaze, flash-fire",62,generation-ii,45,medium-slow,yellow,False,False
+156,quilava,58,64,58,80,65,80,fire,,9,190,"blaze, flash-fire",142,generation-ii,45,medium-slow,yellow,False,False
+157,typhlosion,78,84,78,109,85,100,fire,,17,795,"blaze, flash-fire",240,generation-ii,45,medium-slow,yellow,False,False
+158,totodile,50,65,64,44,48,43,water,,6,95,"torrent, sheer-force",63,generation-ii,45,medium-slow,blue,False,False
+159,croconaw,65,80,80,59,63,58,water,,11,250,"torrent, sheer-force",142,generation-ii,45,medium-slow,blue,False,False
+160,feraligatr,85,105,100,79,83,78,water,,23,888,"torrent, sheer-force",239,generation-ii,45,medium-slow,blue,False,False
+161,sentret,35,46,34,35,45,20,normal,,8,60,"run-away, keen-eye, frisk",43,generation-ii,255,medium,brown,False,False
+162,furret,85,76,64,45,55,90,normal,,18,325,"run-away, keen-eye, frisk",145,generation-ii,90,medium,brown,False,False
+163,hoothoot,60,30,30,36,56,50,normal,flying,7,212,"insomnia, keen-eye, tinted-lens",52,generation-ii,255,medium,brown,False,False
+164,noctowl,100,50,50,86,96,70,normal,flying,16,408,"insomnia, keen-eye, tinted-lens",158,generation-ii,90,medium,brown,False,False
+165,ledyba,40,20,30,40,80,55,bug,flying,10,108,"swarm, early-bird, rattled",53,generation-ii,255,fast,red,False,False
+166,ledian,55,35,50,55,110,85,bug,flying,14,356,"swarm, early-bird, iron-fist",137,generation-ii,90,fast,red,False,False
+167,spinarak,40,60,40,40,40,30,bug,poison,5,85,"swarm, insomnia, sniper",50,generation-ii,255,fast,green,False,False
+168,ariados,70,90,70,60,70,40,bug,poison,11,335,"swarm, insomnia, sniper",140,generation-ii,90,fast,red,False,False
+169,crobat,85,90,80,70,80,130,poison,flying,18,750,"inner-focus, infiltrator",241,generation-ii,90,medium,purple,False,False
+170,chinchou,75,38,38,56,56,67,water,electric,5,120,"volt-absorb, illuminate, water-absorb",66,generation-ii,190,slow,blue,False,False
+171,lanturn,125,58,58,76,76,67,water,electric,12,225,"volt-absorb, illuminate, water-absorb",161,generation-ii,75,slow,blue,False,False
+172,pichu,20,40,15,35,35,60,electric,,3,20,"static, lightning-rod",41,generation-ii,190,medium,yellow,False,False
+173,cleffa,50,25,28,45,55,15,fairy,,3,30,"cute-charm, magic-guard, friend-guard",44,generation-ii,150,fast,pink,False,False
+174,igglybuff,90,30,15,40,20,15,normal,fairy,3,10,"cute-charm, competitive, friend-guard",42,generation-ii,170,fast,pink,False,False
+175,togepi,35,20,65,40,65,20,fairy,,3,15,"hustle, serene-grace, super-luck",49,generation-ii,190,fast,white,False,False
+176,togetic,55,40,85,80,105,40,fairy,flying,6,32,"hustle, serene-grace, super-luck",142,generation-ii,75,fast,white,False,False
+177,natu,40,50,45,70,45,70,psychic,flying,2,20,"synchronize, early-bird, magic-bounce",64,generation-ii,190,medium,green,False,False
+178,xatu,65,75,70,95,70,95,psychic,flying,15,150,"synchronize, early-bird, magic-bounce",165,generation-ii,75,medium,green,False,False
+179,mareep,55,40,40,65,45,35,electric,,6,78,"static, plus",56,generation-ii,235,medium-slow,white,False,False
+180,flaaffy,70,55,55,80,60,45,electric,,8,133,"static, plus",128,generation-ii,120,medium-slow,pink,False,False
+181,ampharos,90,75,85,115,90,55,electric,,14,615,"static, plus",230,generation-ii,45,medium-slow,yellow,False,False
+182,bellossom,75,80,95,90,100,50,grass,,4,58,"chlorophyll, healer",221,generation-ii,45,medium-slow,green,False,False
+183,marill,70,20,50,20,50,40,water,fairy,4,85,"thick-fat, huge-power, sap-sipper",88,generation-ii,190,fast,blue,False,False
+184,azumarill,100,50,80,60,80,50,water,fairy,8,285,"thick-fat, huge-power, sap-sipper",189,generation-ii,75,fast,blue,False,False
+185,sudowoodo,70,100,115,30,65,30,rock,,12,380,"sturdy, rock-head, rattled",144,generation-ii,65,medium,brown,False,False
+186,politoed,90,75,75,90,100,70,water,,11,339,"water-absorb, damp, drizzle",225,generation-ii,45,medium-slow,green,False,False
+187,hoppip,35,35,40,35,55,50,grass,flying,4,5,"chlorophyll, leaf-guard, infiltrator",50,generation-ii,255,medium-slow,pink,False,False
+188,skiploom,55,45,50,45,65,80,grass,flying,6,10,"chlorophyll, leaf-guard, infiltrator",119,generation-ii,120,medium-slow,green,False,False
+189,jumpluff,75,55,70,55,95,110,grass,flying,8,30,"chlorophyll, leaf-guard, infiltrator",207,generation-ii,45,medium-slow,blue,False,False
+190,aipom,55,70,55,40,55,85,normal,,8,115,"run-away, pickup, skill-link",72,generation-ii,45,fast,purple,False,False
+191,sunkern,30,30,30,30,30,30,grass,,3,18,"chlorophyll, solar-power, early-bird",36,generation-ii,235,medium-slow,yellow,False,False
+192,sunflora,75,75,55,105,85,30,grass,,8,85,"chlorophyll, solar-power, early-bird",149,generation-ii,120,medium-slow,yellow,False,False
+193,yanma,65,65,45,75,45,95,bug,flying,12,380,"speed-boost, compound-eyes, frisk",78,generation-ii,75,medium,red,False,False
+194,wooper,55,45,45,25,25,15,water,ground,4,85,"damp, water-absorb, unaware",42,generation-ii,255,medium,blue,False,False
+195,quagsire,95,85,85,65,65,35,water,ground,14,750,"damp, water-absorb, unaware",151,generation-ii,90,medium,blue,False,False
+196,espeon,65,65,60,130,95,110,psychic,,9,265,"synchronize, magic-bounce",184,generation-ii,45,medium,purple,False,False
+197,umbreon,95,65,110,60,130,65,dark,,10,270,"synchronize, inner-focus",184,generation-ii,45,medium,black,False,False
+198,murkrow,60,85,42,85,42,91,dark,flying,5,21,"insomnia, super-luck, prankster",81,generation-ii,30,medium-slow,black,False,False
+199,slowking,95,75,80,100,110,30,water,psychic,20,795,"oblivious, own-tempo, regenerator",172,generation-ii,70,medium,pink,False,False
+200,misdreavus,60,60,60,85,85,85,ghost,,7,10,levitate,87,generation-ii,45,fast,gray,False,False
+201,unown,48,72,48,72,48,48,psychic,,5,50,levitate,118,generation-ii,225,medium,black,False,False
+202,wobbuffet,190,33,58,33,58,33,psychic,,13,285,"shadow-tag, telepathy",142,generation-ii,45,medium,blue,False,False
+203,girafarig,70,80,65,90,65,85,normal,psychic,15,415,"inner-focus, early-bird, sap-sipper",159,generation-ii,60,medium,yellow,False,False
+204,pineco,50,65,90,35,35,15,bug,,6,72,"sturdy, overcoat",58,generation-ii,190,medium,gray,False,False
+205,forretress,75,90,140,60,60,40,bug,steel,12,1258,"sturdy, overcoat",163,generation-ii,75,medium,purple,False,False
+206,dunsparce,100,70,70,65,65,45,normal,,15,140,"serene-grace, run-away, rattled",145,generation-ii,190,medium,yellow,False,False
+207,gligar,65,75,105,35,65,85,ground,flying,11,648,"hyper-cutter, sand-veil, immunity",86,generation-ii,60,medium-slow,purple,False,False
+208,steelix,75,85,200,55,65,30,steel,ground,92,4000,"rock-head, sturdy, sheer-force",179,generation-ii,25,medium,gray,False,False
+209,snubbull,60,80,50,40,40,30,fairy,,6,78,"intimidate, run-away, rattled",60,generation-ii,190,fast,pink,False,False
+210,granbull,90,120,75,60,60,45,fairy,,14,487,"intimidate, quick-feet, rattled",158,generation-ii,75,fast,purple,False,False
+211,qwilfish,65,95,85,55,55,85,water,poison,5,39,"poison-point, swift-swim, intimidate",88,generation-ii,45,medium,gray,False,False
+212,scizor,70,130,100,55,80,65,bug,steel,18,1180,"swarm, technician, light-metal",175,generation-ii,25,medium,red,False,False
+213,shuckle,20,10,230,10,230,5,bug,rock,6,205,"sturdy, gluttony, contrary",177,generation-ii,190,medium-slow,yellow,False,False
+214,heracross,80,125,75,40,95,85,bug,fighting,15,540,"swarm, guts, moxie",175,generation-ii,45,slow,blue,False,False
+215,sneasel,55,95,55,35,75,115,dark,ice,9,280,"inner-focus, keen-eye, pickpocket",86,generation-ii,60,medium-slow,black,False,False
+216,teddiursa,60,80,50,50,50,40,normal,,6,88,"pickup, quick-feet, honey-gather",66,generation-ii,120,medium,brown,False,False
+217,ursaring,90,130,75,75,75,55,normal,,18,1258,"guts, quick-feet, unnerve",175,generation-ii,60,medium,brown,False,False
+218,slugma,40,40,40,70,40,20,fire,,7,350,"magma-armor, flame-body, weak-armor",50,generation-ii,190,medium,red,False,False
+219,magcargo,60,50,120,90,80,30,fire,rock,8,550,"magma-armor, flame-body, weak-armor",151,generation-ii,75,medium,red,False,False
+220,swinub,50,50,40,30,30,50,ice,ground,4,65,"oblivious, snow-cloak, thick-fat",50,generation-ii,225,slow,brown,False,False
+221,piloswine,100,100,80,60,60,50,ice,ground,11,558,"oblivious, snow-cloak, thick-fat",158,generation-ii,75,slow,brown,False,False
+222,corsola,65,55,95,65,95,35,water,rock,6,50,"hustle, natural-cure, regenerator",144,generation-ii,60,fast,pink,False,False
+223,remoraid,35,65,35,65,35,65,water,,6,120,"hustle, sniper, moody",60,generation-ii,190,medium,gray,False,False
+224,octillery,75,105,75,105,75,45,water,,9,285,"suction-cups, sniper, moody",168,generation-ii,75,medium,red,False,False
+225,delibird,45,55,45,65,45,75,ice,flying,9,160,"vital-spirit, hustle, insomnia",116,generation-ii,45,fast,red,False,False
+226,mantine,85,40,70,80,140,70,water,flying,21,2200,"swift-swim, water-absorb, water-veil",170,generation-ii,25,slow,purple,False,False
+227,skarmory,65,80,140,40,70,70,steel,flying,17,505,"keen-eye, sturdy, weak-armor",163,generation-ii,25,slow,gray,False,False
+228,houndour,45,60,30,80,50,65,dark,fire,6,108,"early-bird, flash-fire, unnerve",66,generation-ii,120,slow,black,False,False
+229,houndoom,75,90,50,110,80,95,dark,fire,14,350,"early-bird, flash-fire, unnerve",175,generation-ii,45,slow,black,False,False
+230,kingdra,75,95,95,95,95,85,water,dragon,18,1520,"swift-swim, sniper, damp",243,generation-ii,45,medium,blue,False,False
+231,phanpy,90,60,60,40,40,40,ground,,5,335,"pickup, sand-veil",66,generation-ii,120,medium,blue,False,False
+232,donphan,90,120,120,60,60,50,ground,,11,1200,"sturdy, sand-veil",175,generation-ii,60,medium,gray,False,False
+233,porygon2,85,80,90,105,95,60,normal,,6,325,"trace, download, analytic",180,generation-ii,45,medium,red,False,False
+234,stantler,73,95,62,85,65,85,normal,,14,712,"intimidate, frisk, sap-sipper",163,generation-ii,45,slow,brown,False,False
+235,smeargle,55,20,35,20,45,75,normal,,12,580,"own-tempo, technician, moody",88,generation-ii,45,fast,white,False,False
+236,tyrogue,35,35,35,35,35,35,fighting,,7,210,"guts, steadfast, vital-spirit",42,generation-ii,75,medium,purple,False,False
+237,hitmontop,50,95,95,35,110,70,fighting,,14,480,"intimidate, technician, steadfast",159,generation-ii,45,medium,brown,False,False
+238,smoochum,45,30,15,85,65,65,ice,psychic,4,60,"oblivious, forewarn, hydration",61,generation-ii,45,medium,pink,False,False
+239,elekid,45,63,37,65,55,95,electric,,6,235,"static, vital-spirit",72,generation-ii,45,medium,yellow,False,False
+240,magby,45,75,37,70,55,83,fire,,7,214,"flame-body, vital-spirit",73,generation-ii,45,medium,red,False,False
+241,miltank,95,80,105,40,70,100,normal,,12,755,"thick-fat, scrappy, sap-sipper",172,generation-ii,45,slow,pink,False,False
+242,blissey,255,10,10,75,135,55,normal,,15,468,"natural-cure, serene-grace, healer",608,generation-ii,30,fast,pink,False,False
+243,raikou,90,85,75,115,100,115,electric,,19,1780,"pressure, inner-focus",261,generation-ii,3,slow,yellow,True,False
+244,entei,115,115,85,90,75,100,fire,,21,1980,"pressure, inner-focus",261,generation-ii,3,slow,brown,True,False
+245,suicune,100,75,115,90,115,85,water,,20,1870,"pressure, inner-focus",261,generation-ii,3,slow,blue,True,False
+246,larvitar,50,64,50,45,50,41,rock,ground,6,720,"guts, sand-veil",60,generation-ii,45,slow,green,False,False
+247,pupitar,70,84,70,65,70,51,rock,ground,12,1520,shed-skin,144,generation-ii,45,slow,gray,False,False
+248,tyranitar,100,134,110,95,100,61,rock,dark,20,2020,"sand-stream, unnerve",270,generation-ii,45,slow,green,False,False
+249,lugia,106,90,130,90,154,110,psychic,flying,52,2160,"pressure, multiscale",306,generation-ii,3,slow,white,True,False
+250,ho-oh,106,130,90,110,154,90,fire,flying,38,1990,"pressure, regenerator",306,generation-ii,3,slow,red,True,False
+251,celebi,100,100,100,100,100,100,psychic,grass,6,50,natural-cure,270,generation-ii,45,medium-slow,green,False,True
+252,treecko,40,45,35,65,55,70,grass,,5,50,"overgrow, unburden",62,generation-iii,45,medium-slow,green,False,False
+253,grovyle,50,65,45,85,65,95,grass,,9,216,"overgrow, unburden",142,generation-iii,45,medium-slow,green,False,False
+254,sceptile,70,85,65,105,85,120,grass,,17,522,"overgrow, unburden",239,generation-iii,45,medium-slow,green,False,False
+255,torchic,45,60,40,70,50,45,fire,,4,25,"blaze, speed-boost",62,generation-iii,45,medium-slow,red,False,False
+256,combusken,60,85,60,85,60,55,fire,fighting,9,195,"blaze, speed-boost",142,generation-iii,45,medium-slow,red,False,False
+257,blaziken,80,120,70,110,70,80,fire,fighting,19,520,"blaze, speed-boost",239,generation-iii,45,medium-slow,red,False,False
+258,mudkip,50,70,50,50,50,40,water,,4,76,"torrent, damp",62,generation-iii,45,medium-slow,blue,False,False
+259,marshtomp,70,85,70,60,70,50,water,ground,7,280,"torrent, damp",142,generation-iii,45,medium-slow,blue,False,False
+260,swampert,100,110,90,85,90,60,water,ground,15,819,"torrent, damp",241,generation-iii,45,medium-slow,blue,False,False
+261,poochyena,35,55,35,30,30,35,dark,,5,136,"run-away, quick-feet, rattled",56,generation-iii,255,medium,gray,False,False
+262,mightyena,70,90,70,60,60,70,dark,,10,370,"intimidate, quick-feet, moxie",147,generation-iii,127,medium,gray,False,False
+263,zigzagoon,38,30,41,30,41,60,normal,,4,175,"pickup, gluttony, quick-feet",56,generation-iii,255,medium,brown,False,False
+264,linoone,78,70,61,50,61,100,normal,,5,325,"pickup, gluttony, quick-feet",147,generation-iii,90,medium,white,False,False
+265,wurmple,45,45,35,20,30,20,bug,,3,36,"shield-dust, run-away",56,generation-iii,255,medium,red,False,False
+266,silcoon,50,35,55,25,25,15,bug,,6,100,shed-skin,72,generation-iii,120,medium,white,False,False
+267,beautifly,60,70,50,100,50,65,bug,flying,10,284,"swarm, rivalry",178,generation-iii,45,medium,yellow,False,False
+268,cascoon,50,35,55,25,25,15,bug,,7,115,shed-skin,72,generation-iii,120,medium,purple,False,False
+269,dustox,60,50,70,50,90,65,bug,poison,12,316,"shield-dust, compound-eyes",173,generation-iii,45,medium,green,False,False
+270,lotad,40,30,30,40,50,30,water,grass,5,26,"swift-swim, rain-dish, own-tempo",44,generation-iii,255,medium-slow,green,False,False
+271,lombre,60,50,50,60,70,50,water,grass,12,325,"swift-swim, rain-dish, own-tempo",119,generation-iii,120,medium-slow,green,False,False
+272,ludicolo,80,70,70,90,100,70,water,grass,15,550,"swift-swim, rain-dish, own-tempo",216,generation-iii,45,medium-slow,green,False,False
+273,seedot,40,40,50,30,30,30,grass,,5,40,"chlorophyll, early-bird, pickpocket",44,generation-iii,255,medium-slow,brown,False,False
+274,nuzleaf,70,70,40,60,40,60,grass,dark,10,280,"chlorophyll, early-bird, pickpocket",119,generation-iii,120,medium-slow,brown,False,False
+275,shiftry,90,100,60,90,60,80,grass,dark,13,596,"chlorophyll, wind-rider, pickpocket",216,generation-iii,45,medium-slow,brown,False,False
+276,taillow,40,55,30,30,30,85,normal,flying,3,23,"guts, scrappy",54,generation-iii,200,medium-slow,blue,False,False
+277,swellow,60,85,60,75,50,125,normal,flying,7,198,"guts, scrappy",159,generation-iii,45,medium-slow,blue,False,False
+278,wingull,40,30,30,55,30,85,water,flying,6,95,"keen-eye, hydration, rain-dish",54,generation-iii,190,medium,white,False,False
+279,pelipper,60,50,100,95,70,65,water,flying,12,280,"keen-eye, drizzle, rain-dish",154,generation-iii,45,medium,yellow,False,False
+280,ralts,28,25,25,45,35,40,psychic,fairy,4,66,"synchronize, trace, telepathy",40,generation-iii,235,slow,white,False,False
+281,kirlia,38,35,35,65,55,50,psychic,fairy,8,202,"synchronize, trace, telepathy",97,generation-iii,120,slow,white,False,False
+282,gardevoir,68,65,65,125,115,80,psychic,fairy,16,484,"synchronize, trace, telepathy",233,generation-iii,45,slow,white,False,False
+283,surskit,40,30,32,50,52,65,bug,water,5,17,"swift-swim, rain-dish",54,generation-iii,200,medium,blue,False,False
+284,masquerain,70,60,62,100,82,80,bug,flying,8,36,"intimidate, unnerve",159,generation-iii,75,medium,blue,False,False
+285,shroomish,60,40,60,40,60,35,grass,,4,45,"effect-spore, poison-heal, quick-feet",59,generation-iii,255,fast-then-very-slow,brown,False,False
+286,breloom,60,130,80,60,60,70,grass,fighting,12,392,"effect-spore, poison-heal, technician",161,generation-iii,90,fast-then-very-slow,green,False,False
+287,slakoth,60,60,60,35,35,30,normal,,8,240,truant,56,generation-iii,255,slow,brown,False,False
+288,vigoroth,80,80,80,55,55,90,normal,,14,465,vital-spirit,154,generation-iii,120,slow,white,False,False
+289,slaking,150,160,100,95,65,100,normal,,20,1305,truant,252,generation-iii,45,slow,brown,False,False
+290,nincada,31,45,90,30,30,40,bug,ground,5,55,"compound-eyes, run-away",53,generation-iii,255,slow-then-very-fast,gray,False,False
+291,ninjask,61,90,45,50,50,160,bug,flying,8,120,"speed-boost, infiltrator",160,generation-iii,120,slow-then-very-fast,yellow,False,False
+292,shedinja,1,90,45,30,30,40,bug,ghost,8,12,wonder-guard,83,generation-iii,45,slow-then-very-fast,brown,False,False
+293,whismur,64,51,23,51,23,28,normal,,6,163,"soundproof, rattled",48,generation-iii,190,medium-slow,pink,False,False
+294,loudred,84,71,43,71,43,48,normal,,10,405,"soundproof, scrappy",126,generation-iii,120,medium-slow,blue,False,False
+295,exploud,104,91,63,91,73,68,normal,,15,840,"soundproof, scrappy",221,generation-iii,45,medium-slow,blue,False,False
+296,makuhita,72,60,30,20,30,25,fighting,,10,864,"thick-fat, guts, sheer-force",47,generation-iii,180,fast-then-very-slow,yellow,False,False
+297,hariyama,144,120,60,40,60,50,fighting,,23,2538,"thick-fat, guts, sheer-force",166,generation-iii,200,fast-then-very-slow,brown,False,False
+298,azurill,50,20,40,20,40,20,normal,fairy,2,20,"thick-fat, huge-power, sap-sipper",38,generation-iii,150,fast,blue,False,False
+299,nosepass,30,45,135,45,90,30,rock,,10,970,"sturdy, magnet-pull, sand-force",75,generation-iii,255,medium,gray,False,False
+300,skitty,50,45,45,35,35,50,normal,,6,110,"cute-charm, normalize, wonder-skin",52,generation-iii,255,fast,pink,False,False
+301,delcatty,70,65,65,55,55,90,normal,,11,326,"cute-charm, normalize, wonder-skin",140,generation-iii,60,fast,purple,False,False
+302,sableye,50,75,75,65,65,50,dark,ghost,5,110,"keen-eye, stall, prankster",133,generation-iii,45,medium-slow,purple,False,False
+303,mawile,50,85,85,55,55,50,steel,fairy,6,115,"hyper-cutter, intimidate, sheer-force",133,generation-iii,45,fast,black,False,False
+304,aron,50,70,100,40,40,30,steel,rock,4,600,"sturdy, rock-head, heavy-metal",66,generation-iii,180,slow,gray,False,False
+305,lairon,60,90,140,50,50,40,steel,rock,9,1200,"sturdy, rock-head, heavy-metal",151,generation-iii,90,slow,gray,False,False
+306,aggron,70,110,180,60,60,50,steel,rock,21,3600,"sturdy, rock-head, heavy-metal",239,generation-iii,45,slow,gray,False,False
+307,meditite,30,40,55,40,55,60,fighting,psychic,6,112,"pure-power, telepathy",56,generation-iii,180,medium,blue,False,False
+308,medicham,60,60,75,60,75,80,fighting,psychic,13,315,"pure-power, telepathy",144,generation-iii,90,medium,red,False,False
+309,electrike,40,45,40,65,40,65,electric,,6,152,"static, lightning-rod, minus",59,generation-iii,120,slow,green,False,False
+310,manectric,70,75,60,105,60,105,electric,,15,402,"static, lightning-rod, minus",166,generation-iii,45,slow,yellow,False,False
+311,plusle,60,50,40,85,75,95,electric,,4,42,"plus, lightning-rod",142,generation-iii,200,medium,yellow,False,False
+312,minun,60,40,50,75,85,95,electric,,4,42,"minus, volt-absorb",142,generation-iii,200,medium,yellow,False,False
+313,volbeat,65,73,75,47,85,85,bug,,7,177,"illuminate, swarm, prankster",151,generation-iii,150,slow-then-very-fast,gray,False,False
+314,illumise,65,47,75,73,85,85,bug,,6,177,"oblivious, tinted-lens, prankster",151,generation-iii,150,fast-then-very-slow,purple,False,False
+315,roselia,50,60,45,100,80,65,grass,poison,3,20,"natural-cure, poison-point, leaf-guard",140,generation-iii,150,medium-slow,green,False,False
+316,gulpin,70,43,53,43,53,40,poison,,4,103,"liquid-ooze, sticky-hold, gluttony",60,generation-iii,225,fast-then-very-slow,green,False,False
+317,swalot,100,73,83,73,83,55,poison,,17,800,"liquid-ooze, sticky-hold, gluttony",163,generation-iii,75,fast-then-very-slow,purple,False,False
+318,carvanha,45,90,20,65,20,65,water,dark,8,208,"rough-skin, speed-boost",61,generation-iii,225,slow,red,False,False
+319,sharpedo,70,120,40,95,40,95,water,dark,18,888,"rough-skin, speed-boost",161,generation-iii,60,slow,blue,False,False
+320,wailmer,130,70,35,70,35,60,water,,20,1300,"water-veil, oblivious, pressure",80,generation-iii,125,fast-then-very-slow,blue,False,False
+321,wailord,170,90,45,90,45,60,water,,145,3980,"water-veil, oblivious, pressure",175,generation-iii,60,fast-then-very-slow,blue,False,False
+322,numel,60,60,40,65,45,35,fire,ground,7,240,"oblivious, simple, own-tempo",61,generation-iii,255,medium,yellow,False,False
+323,camerupt,70,100,70,105,75,40,fire,ground,19,2200,"magma-armor, solid-rock, anger-point",161,generation-iii,150,medium,red,False,False
+324,torkoal,70,85,140,85,70,20,fire,,5,804,"white-smoke, drought, shell-armor",165,generation-iii,90,medium,brown,False,False
+325,spoink,60,25,35,70,80,60,psychic,,7,306,"thick-fat, own-tempo, gluttony",66,generation-iii,255,fast,black,False,False
+326,grumpig,80,45,65,90,110,80,psychic,,9,715,"thick-fat, own-tempo, gluttony",165,generation-iii,60,fast,purple,False,False
+327,spinda,60,60,60,60,60,60,normal,,11,50,"own-tempo, tangled-feet, contrary",126,generation-iii,255,fast,brown,False,False
+328,trapinch,45,100,45,45,45,10,ground,,7,150,"hyper-cutter, arena-trap, sheer-force",58,generation-iii,255,medium-slow,brown,False,False
+329,vibrava,50,70,50,50,50,70,ground,dragon,11,153,levitate,119,generation-iii,120,medium-slow,green,False,False
+330,flygon,80,100,80,80,80,100,ground,dragon,20,820,levitate,234,generation-iii,45,medium-slow,green,False,False
+331,cacnea,50,85,40,85,40,35,grass,,4,513,"sand-veil, water-absorb",67,generation-iii,190,medium-slow,green,False,False
+332,cacturne,70,115,60,115,60,55,grass,dark,13,774,"sand-veil, water-absorb",166,generation-iii,60,medium-slow,green,False,False
+333,swablu,45,40,60,40,75,50,normal,flying,4,12,"natural-cure, cloud-nine",62,generation-iii,255,slow-then-very-fast,blue,False,False
+334,altaria,75,70,90,70,105,80,dragon,flying,11,206,"natural-cure, cloud-nine",172,generation-iii,45,slow-then-very-fast,blue,False,False
+335,zangoose,73,115,60,60,60,90,normal,,13,403,"immunity, toxic-boost",160,generation-iii,90,slow-then-very-fast,white,False,False
+336,seviper,73,100,60,100,60,65,poison,,27,525,"shed-skin, infiltrator",160,generation-iii,90,fast-then-very-slow,black,False,False
+337,lunatone,90,55,65,95,85,70,rock,psychic,10,1680,levitate,161,generation-iii,45,fast,yellow,False,False
+338,solrock,90,95,85,55,65,70,rock,psychic,12,1540,levitate,161,generation-iii,45,fast,red,False,False
+339,barboach,50,48,43,46,41,60,water,ground,4,19,"oblivious, anticipation, hydration",58,generation-iii,190,medium,gray,False,False
+340,whiscash,110,78,73,76,71,60,water,ground,9,236,"oblivious, anticipation, hydration",164,generation-iii,75,medium,blue,False,False
+341,corphish,43,80,65,50,35,35,water,,6,115,"hyper-cutter, shell-armor, adaptability",62,generation-iii,205,fast-then-very-slow,red,False,False
+342,crawdaunt,63,120,85,90,55,55,water,dark,11,328,"hyper-cutter, shell-armor, adaptability",164,generation-iii,155,fast-then-very-slow,red,False,False
+343,baltoy,40,40,55,40,70,55,ground,psychic,5,215,levitate,60,generation-iii,255,medium,brown,False,False
+344,claydol,60,70,105,70,120,75,ground,psychic,15,1080,levitate,175,generation-iii,90,medium,black,False,False
+345,lileep,66,41,77,61,87,23,rock,grass,10,238,"suction-cups, storm-drain",71,generation-iii,45,slow-then-very-fast,purple,False,False
+346,cradily,86,81,97,81,107,43,rock,grass,15,604,"suction-cups, storm-drain",173,generation-iii,45,slow-then-very-fast,green,False,False
+347,anorith,45,95,50,40,50,75,rock,bug,7,125,"battle-armor, swift-swim",71,generation-iii,45,slow-then-very-fast,gray,False,False
+348,armaldo,75,125,100,70,80,45,rock,bug,15,682,"battle-armor, swift-swim",173,generation-iii,45,slow-then-very-fast,gray,False,False
+349,feebas,20,15,20,10,55,80,water,,6,74,"swift-swim, oblivious, adaptability",40,generation-iii,255,slow-then-very-fast,brown,False,False
+350,milotic,95,60,79,100,125,81,water,,62,1620,"marvel-scale, competitive, cute-charm",189,generation-iii,60,slow-then-very-fast,pink,False,False
+351,castform,70,70,70,70,70,70,normal,,3,8,forecast,147,generation-iii,45,medium,gray,False,False
+352,kecleon,60,90,70,60,120,40,normal,,10,220,"color-change, protean",154,generation-iii,200,medium-slow,green,False,False
+353,shuppet,44,75,35,63,33,45,ghost,,6,23,"insomnia, frisk, cursed-body",59,generation-iii,225,fast,black,False,False
+354,banette,64,115,65,83,63,65,ghost,,11,125,"insomnia, frisk, cursed-body",159,generation-iii,45,fast,black,False,False
+355,duskull,20,40,90,30,90,25,ghost,,8,150,"levitate, frisk",59,generation-iii,190,fast,black,False,False
+356,dusclops,40,70,130,60,130,25,ghost,,16,306,"pressure, frisk",159,generation-iii,90,fast,black,False,False
+357,tropius,99,68,83,72,87,51,grass,flying,20,1000,"chlorophyll, solar-power, harvest",161,generation-iii,200,slow,green,False,False
+358,chimecho,75,50,80,95,90,65,psychic,,6,10,levitate,159,generation-iii,45,fast,blue,False,False
+359,absol,65,130,60,75,60,75,dark,,12,470,"pressure, super-luck, justified",163,generation-iii,30,medium-slow,white,False,False
+360,wynaut,95,23,48,23,48,23,psychic,,6,140,"shadow-tag, telepathy",52,generation-iii,125,medium,blue,False,False
+361,snorunt,50,50,50,50,50,50,ice,,7,168,"inner-focus, ice-body, moody",60,generation-iii,190,medium,gray,False,False
+362,glalie,80,80,80,80,80,80,ice,,15,2565,"inner-focus, ice-body, moody",168,generation-iii,75,medium,gray,False,False
+363,spheal,70,40,50,55,50,25,ice,water,8,395,"thick-fat, ice-body, oblivious",58,generation-iii,255,medium-slow,blue,False,False
+364,sealeo,90,60,70,75,70,45,ice,water,11,876,"thick-fat, ice-body, oblivious",144,generation-iii,120,medium-slow,blue,False,False
+365,walrein,110,80,90,95,90,65,ice,water,14,1506,"thick-fat, ice-body, oblivious",239,generation-iii,45,medium-slow,blue,False,False
+366,clamperl,35,64,85,74,55,32,water,,4,525,"shell-armor, rattled",69,generation-iii,255,slow-then-very-fast,blue,False,False
+367,huntail,55,104,105,94,75,52,water,,17,270,"swift-swim, water-veil",170,generation-iii,60,slow-then-very-fast,blue,False,False
+368,gorebyss,55,84,105,114,75,52,water,,18,226,"swift-swim, hydration",170,generation-iii,60,slow-then-very-fast,pink,False,False
+369,relicanth,100,90,130,45,65,55,water,rock,10,234,"swift-swim, rock-head, sturdy",170,generation-iii,25,slow,gray,False,False
+370,luvdisc,43,30,55,40,65,97,water,,6,87,"swift-swim, hydration",116,generation-iii,225,fast,pink,False,False
+371,bagon,45,75,60,40,30,50,dragon,,6,421,"rock-head, sheer-force",60,generation-iii,45,slow,blue,False,False
+372,shelgon,65,95,100,60,50,50,dragon,,11,1105,"rock-head, overcoat",147,generation-iii,45,slow,white,False,False
+373,salamence,95,135,80,110,80,100,dragon,flying,15,1026,"intimidate, moxie",270,generation-iii,45,slow,blue,False,False
+374,beldum,40,55,80,35,60,30,steel,psychic,6,952,"clear-body, light-metal",60,generation-iii,3,slow,blue,False,False
+375,metang,60,75,100,55,80,50,steel,psychic,12,2025,"clear-body, light-metal",147,generation-iii,3,slow,blue,False,False
+376,metagross,80,135,130,95,90,70,steel,psychic,16,5500,"clear-body, light-metal",270,generation-iii,3,slow,blue,False,False
+377,regirock,80,100,200,50,100,50,rock,,17,2300,"clear-body, sturdy",261,generation-iii,3,slow,brown,True,False
+378,regice,80,50,100,100,200,50,ice,,18,1750,"clear-body, ice-body",261,generation-iii,3,slow,blue,True,False
+379,registeel,80,75,150,75,150,50,steel,,19,2050,"clear-body, light-metal",261,generation-iii,3,slow,gray,True,False
+380,latias,80,80,90,110,130,110,dragon,psychic,14,400,levitate,270,generation-iii,3,slow,red,True,False
+381,latios,80,90,80,130,110,110,dragon,psychic,20,600,levitate,270,generation-iii,3,slow,blue,True,False
+382,kyogre,100,100,90,150,140,90,water,,45,3520,drizzle,302,generation-iii,3,slow,blue,True,False
+383,groudon,100,150,140,100,90,90,ground,,35,9500,drought,302,generation-iii,3,slow,red,True,False
+384,rayquaza,105,150,90,150,90,95,dragon,flying,70,2065,air-lock,306,generation-iii,45,slow,green,True,False
+385,jirachi,100,100,100,100,100,100,steel,psychic,3,11,serene-grace,270,generation-iii,3,slow,yellow,False,True
+386,deoxys-normal,50,150,50,150,50,150,psychic,,17,608,pressure,270,generation-iii,3,slow,red,False,True
+387,turtwig,55,68,64,45,55,31,grass,,4,102,"overgrow, shell-armor",64,generation-iv,45,medium-slow,green,False,False
+388,grotle,75,89,85,55,65,36,grass,,11,970,"overgrow, shell-armor",142,generation-iv,45,medium-slow,green,False,False
+389,torterra,95,109,105,75,85,56,grass,ground,22,3100,"overgrow, shell-armor",236,generation-iv,45,medium-slow,green,False,False
+390,chimchar,44,58,44,58,44,61,fire,,5,62,"blaze, iron-fist",62,generation-iv,45,medium-slow,brown,False,False
+391,monferno,64,78,52,78,52,81,fire,fighting,9,220,"blaze, iron-fist",142,generation-iv,45,medium-slow,brown,False,False
+392,infernape,76,104,71,104,71,108,fire,fighting,12,550,"blaze, iron-fist",240,generation-iv,45,medium-slow,brown,False,False
+393,piplup,53,51,53,61,56,40,water,,4,52,"torrent, competitive",63,generation-iv,45,medium-slow,blue,False,False
+394,prinplup,64,66,68,81,76,50,water,,8,230,"torrent, competitive",142,generation-iv,45,medium-slow,blue,False,False
+395,empoleon,84,86,88,111,101,60,water,steel,17,845,"torrent, competitive",239,generation-iv,45,medium-slow,blue,False,False
+396,starly,40,55,30,30,30,60,normal,flying,3,20,"keen-eye, reckless",49,generation-iv,255,medium-slow,brown,False,False
+397,staravia,55,75,50,40,40,80,normal,flying,6,155,"intimidate, reckless",119,generation-iv,120,medium-slow,brown,False,False
+398,staraptor,85,120,70,50,60,100,normal,flying,12,249,"intimidate, reckless",218,generation-iv,45,medium-slow,brown,False,False
+399,bidoof,59,45,40,35,40,31,normal,,5,200,"simple, unaware, moody",50,generation-iv,255,medium,brown,False,False
+400,bibarel,79,85,60,55,60,71,normal,water,10,315,"simple, unaware, moody",144,generation-iv,127,medium,brown,False,False
+401,kricketot,37,25,41,25,41,25,bug,,3,22,"shed-skin, run-away",39,generation-iv,255,medium-slow,red,False,False
+402,kricketune,77,85,51,55,51,65,bug,,10,255,"swarm, technician",134,generation-iv,45,medium-slow,red,False,False
+403,shinx,45,65,34,40,34,45,electric,,5,95,"rivalry, intimidate, guts",53,generation-iv,235,medium-slow,blue,False,False
+404,luxio,60,85,49,60,49,60,electric,,9,305,"rivalry, intimidate, guts",127,generation-iv,120,medium-slow,blue,False,False
+405,luxray,80,120,79,95,79,70,electric,,14,420,"rivalry, intimidate, guts",235,generation-iv,45,medium-slow,blue,False,False
+406,budew,40,30,35,50,70,55,grass,poison,2,12,"natural-cure, poison-point, leaf-guard",56,generation-iv,255,medium-slow,green,False,False
+407,roserade,60,70,65,125,105,90,grass,poison,9,145,"natural-cure, poison-point, technician",232,generation-iv,75,medium-slow,green,False,False
+408,cranidos,67,125,40,30,30,58,rock,,9,315,"mold-breaker, sheer-force",70,generation-iv,45,slow-then-very-fast,blue,False,False
+409,rampardos,97,165,60,65,50,58,rock,,16,1025,"mold-breaker, sheer-force",173,generation-iv,45,slow-then-very-fast,blue,False,False
+410,shieldon,30,42,118,42,88,30,rock,steel,5,570,"sturdy, soundproof",70,generation-iv,45,slow-then-very-fast,gray,False,False
+411,bastiodon,60,52,168,47,138,30,rock,steel,13,1495,"sturdy, soundproof",173,generation-iv,45,slow-then-very-fast,gray,False,False
+412,burmy,40,29,45,29,45,36,bug,,2,34,"shed-skin, overcoat",45,generation-iv,120,medium,green,False,False
+413,wormadam-plant,60,59,85,79,105,36,bug,grass,5,65,"anticipation, overcoat",148,generation-iv,45,medium,green,False,False
+414,mothim,70,94,50,94,50,66,bug,flying,9,233,"swarm, tinted-lens",148,generation-iv,45,medium,yellow,False,False
+415,combee,30,30,42,30,42,70,bug,flying,3,55,"honey-gather, hustle",49,generation-iv,120,medium-slow,yellow,False,False
+416,vespiquen,70,80,102,80,102,40,bug,flying,12,385,"pressure, unnerve",166,generation-iv,45,medium-slow,yellow,False,False
+417,pachirisu,60,45,70,45,90,95,electric,,4,39,"run-away, pickup, volt-absorb",142,generation-iv,200,medium,white,False,False
+418,buizel,55,65,35,60,30,85,water,,7,295,"swift-swim, water-veil",66,generation-iv,190,medium,brown,False,False
+419,floatzel,85,105,55,85,50,115,water,,11,335,"swift-swim, water-veil",173,generation-iv,75,medium,brown,False,False
+420,cherubi,45,35,45,62,53,35,grass,,4,33,chlorophyll,55,generation-iv,190,medium,pink,False,False
+421,cherrim,70,60,70,87,78,85,grass,,5,93,flower-gift,158,generation-iv,75,medium,purple,False,False
+422,shellos,76,48,48,57,62,34,water,,3,63,"sticky-hold, storm-drain, sand-force",65,generation-iv,190,medium,purple,False,False
+423,gastrodon,111,83,68,92,82,39,water,ground,9,299,"sticky-hold, storm-drain, sand-force",166,generation-iv,75,medium,purple,False,False
+424,ambipom,75,100,66,60,66,115,normal,,12,203,"technician, pickup, skill-link",169,generation-iv,45,fast,purple,False,False
+425,drifloon,90,50,34,60,44,70,ghost,flying,4,12,"aftermath, unburden, flare-boost",70,generation-iv,125,fast-then-very-slow,purple,False,False
+426,drifblim,150,80,44,90,54,80,ghost,flying,12,150,"aftermath, unburden, flare-boost",174,generation-iv,60,fast-then-very-slow,purple,False,False
+427,buneary,55,66,44,44,56,85,normal,,4,55,"run-away, klutz, limber",70,generation-iv,190,medium,brown,False,False
+428,lopunny,65,76,84,54,96,105,normal,,12,333,"cute-charm, klutz, limber",168,generation-iv,60,medium,brown,False,False
+429,mismagius,60,60,60,105,105,105,ghost,,9,44,levitate,173,generation-iv,45,fast,purple,False,False
+430,honchkrow,100,125,52,105,52,71,dark,flying,9,273,"insomnia, super-luck, moxie",177,generation-iv,30,medium-slow,black,False,False
+431,glameow,49,55,42,42,37,85,normal,,5,39,"limber, own-tempo, keen-eye",62,generation-iv,190,fast,gray,False,False
+432,purugly,71,82,64,64,59,112,normal,,10,438,"thick-fat, own-tempo, defiant",158,generation-iv,75,fast,gray,False,False
+433,chingling,45,30,50,65,50,45,psychic,,2,6,levitate,57,generation-iv,120,fast,yellow,False,False
+434,stunky,63,63,47,41,41,74,poison,dark,4,192,"stench, aftermath, keen-eye",66,generation-iv,225,medium,purple,False,False
+435,skuntank,103,93,67,71,61,84,poison,dark,10,380,"stench, aftermath, keen-eye",168,generation-iv,60,medium,purple,False,False
+436,bronzor,57,24,86,24,86,23,steel,psychic,5,605,"levitate, heatproof, heavy-metal",60,generation-iv,255,medium,green,False,False
+437,bronzong,67,89,116,79,116,33,steel,psychic,13,1870,"levitate, heatproof, heavy-metal",175,generation-iv,90,medium,green,False,False
+438,bonsly,50,80,95,10,45,10,rock,,5,150,"sturdy, rock-head, rattled",58,generation-iv,255,medium,brown,False,False
+439,mime-jr,20,25,45,70,90,60,psychic,fairy,6,130,"soundproof, filter, technician",62,generation-iv,145,medium,pink,False,False
+440,happiny,100,5,5,15,65,30,normal,,6,244,"natural-cure, serene-grace, friend-guard",110,generation-iv,130,fast,pink,False,False
+441,chatot,76,65,45,92,42,91,normal,flying,5,19,"keen-eye, tangled-feet, big-pecks",144,generation-iv,30,medium-slow,black,False,False
+442,spiritomb,50,92,108,92,108,35,ghost,dark,10,1080,"pressure, infiltrator",170,generation-iv,100,medium,purple,False,False
+443,gible,58,70,45,40,45,42,dragon,ground,7,205,"sand-veil, rough-skin",60,generation-iv,45,slow,blue,False,False
+444,gabite,68,90,65,50,55,82,dragon,ground,14,560,"sand-veil, rough-skin",144,generation-iv,45,slow,blue,False,False
+445,garchomp,108,130,95,80,85,102,dragon,ground,19,950,"sand-veil, rough-skin",270,generation-iv,45,slow,blue,False,False
+446,munchlax,135,85,40,40,85,5,normal,,6,1050,"pickup, thick-fat, gluttony",78,generation-iv,50,slow,black,False,False
+447,riolu,40,70,40,35,40,60,fighting,,7,202,"steadfast, inner-focus, prankster",57,generation-iv,75,medium-slow,blue,False,False
+448,lucario,70,110,70,115,70,90,fighting,steel,12,540,"steadfast, inner-focus, justified",184,generation-iv,45,medium-slow,blue,False,False
+449,hippopotas,68,72,78,38,42,32,ground,,8,495,"sand-stream, sand-force",66,generation-iv,140,slow,brown,False,False
+450,hippowdon,108,112,118,68,72,47,ground,,20,3000,"sand-stream, sand-force",184,generation-iv,60,slow,brown,False,False
+451,skorupi,40,50,90,30,55,65,poison,bug,8,120,"battle-armor, sniper, keen-eye",66,generation-iv,120,slow,purple,False,False
+452,drapion,70,90,110,60,75,95,poison,dark,13,615,"battle-armor, sniper, keen-eye",175,generation-iv,45,slow,purple,False,False
+453,croagunk,48,61,40,61,40,50,poison,fighting,7,230,"anticipation, dry-skin, poison-touch",60,generation-iv,140,medium,blue,False,False
+454,toxicroak,83,106,65,86,65,85,poison,fighting,13,444,"anticipation, dry-skin, poison-touch",172,generation-iv,75,medium,blue,False,False
+455,carnivine,74,100,72,90,72,46,grass,,14,270,levitate,159,generation-iv,200,slow,green,False,False
+456,finneon,49,49,56,49,61,66,water,,4,70,"swift-swim, storm-drain, water-veil",66,generation-iv,190,slow-then-very-fast,blue,False,False
+457,lumineon,69,69,76,69,86,91,water,,12,240,"swift-swim, storm-drain, water-veil",161,generation-iv,75,slow-then-very-fast,blue,False,False
+458,mantyke,45,20,50,60,120,50,water,flying,10,650,"swift-swim, water-absorb, water-veil",69,generation-iv,25,slow,blue,False,False
+459,snover,60,62,50,62,60,40,grass,ice,10,505,"snow-warning, soundproof",67,generation-iv,120,slow,white,False,False
+460,abomasnow,90,92,75,92,85,60,grass,ice,22,1355,"snow-warning, soundproof",173,generation-iv,60,slow,white,False,False
+461,weavile,70,120,65,45,85,125,dark,ice,11,340,"pressure, pickpocket",179,generation-iv,45,medium-slow,black,False,False
+462,magnezone,70,70,115,130,90,60,electric,steel,12,1800,"magnet-pull, sturdy, analytic",241,generation-iv,30,medium,gray,False,False
+463,lickilicky,110,85,95,80,95,50,normal,,17,1400,"own-tempo, oblivious, cloud-nine",180,generation-iv,30,medium,pink,False,False
+464,rhyperior,115,140,130,55,55,40,ground,rock,24,2828,"lightning-rod, solid-rock, reckless",241,generation-iv,30,slow,gray,False,False
+465,tangrowth,100,100,125,110,50,50,grass,,20,1286,"chlorophyll, leaf-guard, regenerator",187,generation-iv,30,medium,blue,False,False
+466,electivire,75,123,67,95,85,95,electric,,18,1386,"motor-drive, vital-spirit",243,generation-iv,30,medium,yellow,False,False
+467,magmortar,75,95,67,125,95,83,fire,,16,680,"flame-body, vital-spirit",243,generation-iv,30,medium,red,False,False
+468,togekiss,85,50,95,120,115,80,fairy,flying,15,380,"hustle, serene-grace, super-luck",245,generation-iv,30,fast,white,False,False
+469,yanmega,86,76,86,116,56,95,bug,flying,19,515,"speed-boost, tinted-lens, frisk",180,generation-iv,30,medium,green,False,False
+470,leafeon,65,110,130,60,65,95,grass,,10,255,"leaf-guard, chlorophyll",184,generation-iv,45,medium,green,False,False
+471,glaceon,65,60,110,130,95,65,ice,,8,259,"snow-cloak, ice-body",184,generation-iv,45,medium,blue,False,False
+472,gliscor,75,95,125,45,75,95,ground,flying,20,425,"hyper-cutter, sand-veil, poison-heal",179,generation-iv,30,medium-slow,purple,False,False
+473,mamoswine,110,130,80,70,60,80,ice,ground,25,2910,"oblivious, snow-cloak, thick-fat",239,generation-iv,50,slow,brown,False,False
+474,porygon-z,85,80,70,135,75,90,normal,,9,340,"adaptability, download, analytic",241,generation-iv,30,medium,red,False,False
+475,gallade,68,125,65,65,115,80,psychic,fighting,16,520,"steadfast, sharpness, justified",233,generation-iv,45,slow,white,False,False
+476,probopass,60,55,145,75,150,40,rock,steel,14,3400,"sturdy, magnet-pull, sand-force",184,generation-iv,60,medium,gray,False,False
+477,dusknoir,45,100,135,65,135,45,ghost,,22,1066,"pressure, frisk",236,generation-iv,45,fast,black,False,False
+478,froslass,70,80,70,80,70,110,ice,ghost,13,266,"snow-cloak, cursed-body",168,generation-iv,75,medium,white,False,False
+479,rotom,50,50,77,95,77,91,electric,ghost,3,3,levitate,154,generation-iv,45,medium,red,False,False
+480,uxie,75,75,130,75,130,95,psychic,,3,3,levitate,261,generation-iv,3,slow,yellow,True,False
+481,mesprit,80,105,105,105,105,80,psychic,,3,3,levitate,261,generation-iv,3,slow,pink,True,False
+482,azelf,75,125,70,125,70,115,psychic,,3,3,levitate,261,generation-iv,3,slow,blue,True,False
+483,dialga,100,120,120,150,100,90,steel,dragon,54,6830,"pressure, telepathy",306,generation-iv,3,slow,white,True,False
+484,palkia,90,120,100,150,120,100,water,dragon,42,3360,"pressure, telepathy",306,generation-iv,3,slow,purple,True,False
+485,heatran,91,90,106,130,106,77,fire,steel,17,4300,"flash-fire, flame-body",270,generation-iv,3,slow,brown,True,False
+486,regigigas,110,160,110,80,110,100,normal,,37,4200,slow-start,302,generation-iv,3,slow,white,True,False
+487,giratina-altered,150,100,120,100,120,90,ghost,dragon,45,7500,"pressure, telepathy",306,generation-iv,3,slow,black,True,False
+488,cresselia,120,70,110,75,120,85,psychic,,15,856,levitate,270,generation-iv,3,slow,yellow,True,False
+489,phione,80,80,80,80,80,80,water,,4,31,hydration,216,generation-iv,30,slow,blue,False,True
+490,manaphy,100,100,100,100,100,100,water,,3,14,hydration,270,generation-iv,3,slow,blue,False,True
+491,darkrai,70,90,90,135,90,125,dark,,15,505,bad-dreams,270,generation-iv,3,slow,black,False,True
+492,shaymin-land,100,100,100,100,100,100,grass,,2,21,natural-cure,270,generation-iv,45,medium-slow,green,False,True
+493,arceus,120,120,120,120,120,120,normal,,32,3200,multitype,324,generation-iv,3,slow,white,False,True
+494,victini,100,100,100,100,100,100,psychic,fire,4,40,victory-star,270,generation-v,3,slow,yellow,False,True
+495,snivy,45,45,55,45,55,63,grass,,6,81,"overgrow, contrary",62,generation-v,45,medium-slow,green,False,False
+496,servine,60,60,75,60,75,83,grass,,8,160,"overgrow, contrary",145,generation-v,45,medium-slow,green,False,False
+497,serperior,75,75,95,75,95,113,grass,,33,630,"overgrow, contrary",238,generation-v,45,medium-slow,green,False,False
+498,tepig,65,63,45,45,45,45,fire,,5,99,"blaze, thick-fat",62,generation-v,45,medium-slow,red,False,False
+499,pignite,90,93,55,70,55,55,fire,fighting,10,555,"blaze, thick-fat",146,generation-v,45,medium-slow,red,False,False
+500,emboar,110,123,65,100,65,65,fire,fighting,16,1500,"blaze, reckless",238,generation-v,45,medium-slow,red,False,False
+501,oshawott,55,55,45,63,45,45,water,,5,59,"torrent, shell-armor",62,generation-v,45,medium-slow,blue,False,False
+502,dewott,75,75,60,83,60,60,water,,8,245,"torrent, shell-armor",145,generation-v,45,medium-slow,blue,False,False
+503,samurott,95,100,85,108,70,70,water,,15,946,"torrent, shell-armor",238,generation-v,45,medium-slow,blue,False,False
+504,patrat,45,55,39,35,39,42,normal,,5,116,"run-away, keen-eye, analytic",51,generation-v,255,medium,brown,False,False
+505,watchog,60,85,69,60,69,77,normal,,11,270,"illuminate, keen-eye, analytic",147,generation-v,255,medium,brown,False,False
+506,lillipup,45,60,45,25,45,55,normal,,4,41,"vital-spirit, pickup, run-away",55,generation-v,255,medium-slow,brown,False,False
+507,herdier,65,80,65,35,65,60,normal,,9,147,"intimidate, sand-rush, scrappy",130,generation-v,120,medium-slow,gray,False,False
+508,stoutland,85,110,90,45,90,80,normal,,12,610,"intimidate, sand-rush, scrappy",225,generation-v,45,medium-slow,gray,False,False
+509,purrloin,41,50,37,50,37,66,dark,,4,101,"limber, unburden, prankster",56,generation-v,255,medium,purple,False,False
+510,liepard,64,88,50,88,50,106,dark,,11,375,"limber, unburden, prankster",156,generation-v,90,medium,purple,False,False
+511,pansage,50,53,48,53,48,64,grass,,6,105,"gluttony, overgrow",63,generation-v,190,medium,green,False,False
+512,simisage,75,98,63,98,63,101,grass,,11,305,"gluttony, overgrow",174,generation-v,75,medium,green,False,False
+513,pansear,50,53,48,53,48,64,fire,,6,110,"gluttony, blaze",63,generation-v,190,medium,red,False,False
+514,simisear,75,98,63,98,63,101,fire,,10,280,"gluttony, blaze",174,generation-v,75,medium,red,False,False
+515,panpour,50,53,48,53,48,64,water,,6,135,"gluttony, torrent",63,generation-v,190,medium,blue,False,False
+516,simipour,75,98,63,98,63,101,water,,10,290,"gluttony, torrent",174,generation-v,75,medium,blue,False,False
+517,munna,76,25,45,67,55,24,psychic,,6,233,"forewarn, synchronize, telepathy",58,generation-v,190,fast,pink,False,False
+518,musharna,116,55,85,107,95,29,psychic,,11,605,"forewarn, synchronize, telepathy",170,generation-v,75,fast,pink,False,False
+519,pidove,50,55,50,36,30,43,normal,flying,3,21,"big-pecks, super-luck, rivalry",53,generation-v,255,medium-slow,gray,False,False
+520,tranquill,62,77,62,50,42,65,normal,flying,6,150,"big-pecks, super-luck, rivalry",125,generation-v,120,medium-slow,gray,False,False
+521,unfezant,80,115,80,65,55,93,normal,flying,12,290,"big-pecks, super-luck, rivalry",220,generation-v,45,medium-slow,gray,False,False
+522,blitzle,45,60,32,50,32,76,electric,,8,298,"lightning-rod, motor-drive, sap-sipper",59,generation-v,190,medium,black,False,False
+523,zebstrika,75,100,63,80,63,116,electric,,16,795,"lightning-rod, motor-drive, sap-sipper",174,generation-v,75,medium,black,False,False
+524,roggenrola,55,75,85,25,25,15,rock,,4,180,"sturdy, weak-armor, sand-force",56,generation-v,255,medium-slow,blue,False,False
+525,boldore,70,105,105,50,40,20,rock,,9,1020,"sturdy, weak-armor, sand-force",137,generation-v,120,medium-slow,blue,False,False
+526,gigalith,85,135,130,60,80,25,rock,,17,2600,"sturdy, sand-stream, sand-force",232,generation-v,45,medium-slow,blue,False,False
+527,woobat,65,45,43,55,43,72,psychic,flying,4,21,"unaware, klutz, simple",65,generation-v,190,medium,blue,False,False
+528,swoobat,67,57,55,77,55,114,psychic,flying,9,105,"unaware, klutz, simple",149,generation-v,45,medium,blue,False,False
+529,drilbur,60,85,40,30,45,68,ground,,3,85,"sand-rush, sand-force, mold-breaker",66,generation-v,120,medium,gray,False,False
+530,excadrill,110,135,60,50,65,88,ground,steel,7,404,"sand-rush, sand-force, mold-breaker",178,generation-v,60,medium,gray,False,False
+531,audino,103,60,86,60,86,50,normal,,11,310,"healer, regenerator, klutz",390,generation-v,255,fast,pink,False,False
+532,timburr,75,80,55,25,35,35,fighting,,6,125,"guts, sheer-force, iron-fist",61,generation-v,180,medium-slow,gray,False,False
+533,gurdurr,85,105,85,40,50,40,fighting,,12,400,"guts, sheer-force, iron-fist",142,generation-v,90,medium-slow,gray,False,False
+534,conkeldurr,105,140,95,55,65,45,fighting,,14,870,"guts, sheer-force, iron-fist",227,generation-v,45,medium-slow,brown,False,False
+535,tympole,50,50,40,50,40,64,water,,5,45,"swift-swim, hydration, water-absorb",59,generation-v,255,medium-slow,blue,False,False
+536,palpitoad,75,65,55,65,55,69,water,ground,8,170,"swift-swim, hydration, water-absorb",134,generation-v,120,medium-slow,blue,False,False
+537,seismitoad,105,95,75,85,75,74,water,ground,15,620,"swift-swim, poison-touch, water-absorb",229,generation-v,45,medium-slow,blue,False,False
+538,throh,120,100,85,30,85,45,fighting,,13,555,"guts, inner-focus, mold-breaker",163,generation-v,45,medium,red,False,False
+539,sawk,75,125,75,30,75,85,fighting,,14,510,"sturdy, inner-focus, mold-breaker",163,generation-v,45,medium,blue,False,False
+540,sewaddle,45,53,70,40,60,42,bug,grass,3,25,"swarm, chlorophyll, overcoat",62,generation-v,255,medium-slow,yellow,False,False
+541,swadloon,55,63,90,50,80,42,bug,grass,5,73,"leaf-guard, chlorophyll, overcoat",133,generation-v,120,medium-slow,green,False,False
+542,leavanny,75,103,80,70,80,92,bug,grass,12,205,"swarm, chlorophyll, overcoat",225,generation-v,45,medium-slow,yellow,False,False
+543,venipede,30,45,59,30,39,57,bug,poison,4,53,"poison-point, swarm, speed-boost",52,generation-v,255,medium-slow,red,False,False
+544,whirlipede,40,55,99,40,79,47,bug,poison,12,585,"poison-point, swarm, speed-boost",126,generation-v,120,medium-slow,gray,False,False
+545,scolipede,60,100,89,55,69,112,bug,poison,25,2005,"poison-point, swarm, speed-boost",218,generation-v,45,medium-slow,red,False,False
+546,cottonee,40,27,60,37,50,66,grass,fairy,3,6,"prankster, infiltrator, chlorophyll",56,generation-v,190,medium,green,False,False
+547,whimsicott,60,67,85,77,75,116,grass,fairy,7,66,"prankster, infiltrator, chlorophyll",168,generation-v,75,medium,green,False,False
+548,petilil,45,35,50,70,50,30,grass,,5,66,"chlorophyll, own-tempo, leaf-guard",56,generation-v,190,medium,green,False,False
+549,lilligant,70,60,75,110,75,90,grass,,11,163,"chlorophyll, own-tempo, leaf-guard",168,generation-v,75,medium,green,False,False
+550,basculin-red-striped,70,92,65,80,55,98,water,,10,180,"reckless, adaptability, mold-breaker",161,generation-v,25,medium,green,False,False
+551,sandile,50,72,35,35,35,65,ground,dark,7,152,"intimidate, moxie, anger-point",58,generation-v,180,medium-slow,brown,False,False
+552,krokorok,60,82,45,45,45,74,ground,dark,10,334,"intimidate, moxie, anger-point",123,generation-v,90,medium-slow,brown,False,False
+553,krookodile,95,117,80,65,70,92,ground,dark,15,963,"intimidate, moxie, anger-point",234,generation-v,45,medium-slow,red,False,False
+554,darumaka,70,90,45,15,45,50,fire,,6,375,"hustle, inner-focus",63,generation-v,120,medium-slow,red,False,False
+555,darmanitan-standard,105,140,55,30,55,95,fire,,13,929,"sheer-force, zen-mode",168,generation-v,60,medium-slow,red,False,False
+556,maractus,75,86,67,106,67,60,grass,,10,280,"water-absorb, chlorophyll, storm-drain",161,generation-v,255,medium,green,False,False
+557,dwebble,50,65,85,35,35,55,bug,rock,3,145,"sturdy, shell-armor, weak-armor",65,generation-v,190,medium,red,False,False
+558,crustle,70,105,125,65,75,45,bug,rock,14,2000,"sturdy, shell-armor, weak-armor",170,generation-v,75,medium,red,False,False
+559,scraggy,50,75,70,35,70,48,dark,fighting,6,118,"shed-skin, moxie, intimidate",70,generation-v,180,medium,yellow,False,False
+560,scrafty,65,90,115,45,115,58,dark,fighting,11,300,"shed-skin, moxie, intimidate",171,generation-v,90,medium,red,False,False
+561,sigilyph,72,58,80,103,80,97,psychic,flying,14,140,"wonder-skin, magic-guard, tinted-lens",172,generation-v,45,medium,black,False,False
+562,yamask,38,30,85,55,65,30,ghost,,5,15,mummy,61,generation-v,190,medium,black,False,False
+563,cofagrigus,58,50,145,95,105,30,ghost,,17,765,mummy,169,generation-v,90,medium,yellow,False,False
+564,tirtouga,54,78,103,53,45,22,water,rock,7,165,"solid-rock, sturdy, swift-swim",71,generation-v,45,medium,blue,False,False
+565,carracosta,74,108,133,83,65,32,water,rock,12,810,"solid-rock, sturdy, swift-swim",173,generation-v,45,medium,blue,False,False
+566,archen,55,112,45,74,45,70,rock,flying,5,95,defeatist,71,generation-v,45,medium,yellow,False,False
+567,archeops,75,140,65,112,65,110,rock,flying,14,320,defeatist,177,generation-v,45,medium,yellow,False,False
+568,trubbish,50,50,62,40,62,65,poison,,6,310,"stench, sticky-hold, aftermath",66,generation-v,190,medium,green,False,False
+569,garbodor,80,95,82,60,82,75,poison,,19,1073,"stench, weak-armor, aftermath",166,generation-v,60,medium,green,False,False
+570,zorua,40,65,40,80,40,65,dark,,7,125,illusion,66,generation-v,75,medium-slow,gray,False,False
+571,zoroark,60,105,60,120,60,105,dark,,16,811,illusion,179,generation-v,45,medium-slow,gray,False,False
+572,minccino,55,50,40,40,40,75,normal,,4,58,"cute-charm, technician, skill-link",60,generation-v,255,fast,gray,False,False
+573,cinccino,75,95,60,65,60,115,normal,,5,75,"cute-charm, technician, skill-link",165,generation-v,60,fast,gray,False,False
+574,gothita,45,30,50,55,65,45,psychic,,4,58,"frisk, competitive, shadow-tag",58,generation-v,200,medium-slow,purple,False,False
+575,gothorita,60,45,70,75,85,55,psychic,,7,180,"frisk, competitive, shadow-tag",137,generation-v,100,medium-slow,purple,False,False
+576,gothitelle,70,55,95,95,110,65,psychic,,15,440,"frisk, competitive, shadow-tag",221,generation-v,50,medium-slow,purple,False,False
+577,solosis,45,30,40,105,50,20,psychic,,3,10,"overcoat, magic-guard, regenerator",58,generation-v,200,medium-slow,green,False,False
+578,duosion,65,40,50,125,60,30,psychic,,6,80,"overcoat, magic-guard, regenerator",130,generation-v,100,medium-slow,green,False,False
+579,reuniclus,110,65,75,125,85,30,psychic,,10,201,"overcoat, magic-guard, regenerator",221,generation-v,50,medium-slow,green,False,False
+580,ducklett,62,44,50,44,50,55,water,flying,5,55,"keen-eye, big-pecks, hydration",61,generation-v,190,medium,blue,False,False
+581,swanna,75,87,63,87,63,98,water,flying,13,242,"keen-eye, big-pecks, hydration",166,generation-v,45,medium,white,False,False
+582,vanillite,36,50,50,65,60,44,ice,,4,57,"ice-body, snow-cloak, weak-armor",61,generation-v,255,slow,white,False,False
+583,vanillish,51,65,65,80,75,59,ice,,11,410,"ice-body, snow-cloak, weak-armor",138,generation-v,120,slow,white,False,False
+584,vanilluxe,71,95,85,110,95,79,ice,,13,575,"ice-body, snow-warning, weak-armor",241,generation-v,45,slow,white,False,False
+585,deerling,60,60,50,40,50,75,normal,grass,6,195,"chlorophyll, sap-sipper, serene-grace",67,generation-v,190,medium,pink,False,False
+586,sawsbuck,80,100,70,60,70,95,normal,grass,19,925,"chlorophyll, sap-sipper, serene-grace",166,generation-v,75,medium,brown,False,False
+587,emolga,55,75,60,75,60,103,electric,flying,4,50,"static, motor-drive",150,generation-v,200,medium,white,False,False
+588,karrablast,50,75,45,40,45,60,bug,,5,59,"swarm, shed-skin, no-guard",63,generation-v,200,medium,blue,False,False
+589,escavalier,70,135,105,60,105,20,bug,steel,10,330,"swarm, shell-armor, overcoat",173,generation-v,75,medium,gray,False,False
+590,foongus,69,55,45,55,55,15,grass,poison,2,10,"effect-spore, regenerator",59,generation-v,190,medium,white,False,False
+591,amoonguss,114,85,70,85,80,30,grass,poison,6,105,"effect-spore, regenerator",162,generation-v,75,medium,white,False,False
+592,frillish,55,40,50,65,85,40,water,ghost,12,330,"water-absorb, cursed-body, damp",67,generation-v,190,medium,white,False,False
+593,jellicent,100,60,70,85,105,60,water,ghost,22,1350,"water-absorb, cursed-body, damp",168,generation-v,60,medium,white,False,False
+594,alomomola,165,75,80,40,45,65,water,,12,316,"healer, hydration, regenerator",165,generation-v,75,fast,pink,False,False
+595,joltik,50,47,50,57,50,65,bug,electric,1,6,"compound-eyes, unnerve, swarm",64,generation-v,190,medium,yellow,False,False
+596,galvantula,70,77,60,97,60,108,bug,electric,8,143,"compound-eyes, unnerve, swarm",165,generation-v,75,medium,yellow,False,False
+597,ferroseed,44,50,91,24,86,10,grass,steel,6,188,iron-barbs,61,generation-v,255,medium,gray,False,False
+598,ferrothorn,74,94,131,54,116,20,grass,steel,10,1100,"iron-barbs, anticipation",171,generation-v,90,medium,gray,False,False
+599,klink,40,55,70,45,60,30,steel,,3,210,"plus, minus, clear-body",60,generation-v,130,medium-slow,gray,False,False
+600,klang,60,80,95,70,85,50,steel,,6,510,"plus, minus, clear-body",154,generation-v,60,medium-slow,gray,False,False
+601,klinklang,60,100,115,70,85,90,steel,,6,810,"plus, minus, clear-body",234,generation-v,30,medium-slow,gray,False,False
+602,tynamo,35,55,40,45,40,60,electric,,2,3,levitate,55,generation-v,190,slow,white,False,False
+603,eelektrik,65,85,70,75,70,40,electric,,12,220,levitate,142,generation-v,60,slow,blue,False,False
+604,eelektross,85,115,80,105,80,50,electric,,21,805,levitate,232,generation-v,30,slow,blue,False,False
+605,elgyem,55,55,55,85,55,30,psychic,,5,90,"telepathy, synchronize, analytic",67,generation-v,255,medium,blue,False,False
+606,beheeyem,75,75,75,125,95,40,psychic,,10,345,"telepathy, synchronize, analytic",170,generation-v,90,medium,brown,False,False
+607,litwick,50,30,55,65,55,20,ghost,fire,3,31,"flash-fire, flame-body, infiltrator",55,generation-v,190,medium-slow,white,False,False
+608,lampent,60,40,60,95,60,55,ghost,fire,6,130,"flash-fire, flame-body, infiltrator",130,generation-v,90,medium-slow,black,False,False
+609,chandelure,60,55,90,145,90,80,ghost,fire,10,343,"flash-fire, flame-body, infiltrator",234,generation-v,45,medium-slow,black,False,False
+610,axew,46,87,60,30,40,57,dragon,,6,180,"rivalry, mold-breaker, unnerve",64,generation-v,75,slow,green,False,False
+611,fraxure,66,117,70,40,50,67,dragon,,10,360,"rivalry, mold-breaker, unnerve",144,generation-v,60,slow,green,False,False
+612,haxorus,76,147,90,60,70,97,dragon,,18,1055,"rivalry, mold-breaker, unnerve",243,generation-v,45,slow,yellow,False,False
+613,cubchoo,55,70,40,60,40,40,ice,,5,85,"snow-cloak, slush-rush, rattled",61,generation-v,120,medium,white,False,False
+614,beartic,95,130,80,70,80,50,ice,,26,2600,"snow-cloak, slush-rush, swift-swim",177,generation-v,60,medium,white,False,False
+615,cryogonal,80,50,50,95,135,105,ice,,11,1480,levitate,180,generation-v,25,medium,blue,False,False
+616,shelmet,50,40,85,40,65,25,bug,,4,77,"hydration, shell-armor, overcoat",61,generation-v,200,medium,red,False,False
+617,accelgor,80,70,40,100,60,145,bug,,8,253,"hydration, sticky-hold, unburden",173,generation-v,75,medium,red,False,False
+618,stunfisk,109,66,84,81,99,32,ground,electric,7,110,"static, limber, sand-veil",165,generation-v,75,medium,brown,False,False
+619,mienfoo,45,85,50,55,50,65,fighting,,9,200,"inner-focus, regenerator, reckless",70,generation-v,180,medium-slow,yellow,False,False
+620,mienshao,65,125,60,95,60,105,fighting,,14,355,"inner-focus, regenerator, reckless",179,generation-v,45,medium-slow,purple,False,False
+621,druddigon,77,120,90,60,90,48,dragon,,16,1390,"rough-skin, sheer-force, mold-breaker",170,generation-v,45,medium,red,False,False
+622,golett,59,74,50,35,50,35,ground,ghost,10,920,"iron-fist, klutz, no-guard",61,generation-v,190,medium,green,False,False
+623,golurk,89,124,80,55,80,55,ground,ghost,28,3300,"iron-fist, klutz, no-guard",169,generation-v,90,medium,green,False,False
+624,pawniard,45,85,70,40,40,60,dark,steel,5,102,"defiant, inner-focus, pressure",68,generation-v,120,medium,red,False,False
+625,bisharp,65,125,100,60,70,70,dark,steel,16,700,"defiant, inner-focus, pressure",172,generation-v,45,medium,red,False,False
+626,bouffalant,95,110,95,40,95,55,normal,,16,946,"reckless, sap-sipper, soundproof",172,generation-v,45,medium,brown,False,False
+627,rufflet,70,83,50,37,50,60,normal,flying,5,105,"keen-eye, sheer-force, hustle",70,generation-v,190,slow,white,False,False
+628,braviary,100,123,75,57,75,80,normal,flying,15,410,"keen-eye, sheer-force, defiant",179,generation-v,60,slow,red,False,False
+629,vullaby,70,55,75,45,65,60,dark,flying,5,90,"big-pecks, overcoat, weak-armor",74,generation-v,190,slow,brown,False,False
+630,mandibuzz,110,65,105,55,95,80,dark,flying,12,395,"big-pecks, overcoat, weak-armor",179,generation-v,60,slow,brown,False,False
+631,heatmor,85,97,66,105,66,65,fire,,14,580,"gluttony, flash-fire, white-smoke",169,generation-v,90,medium,red,False,False
+632,durant,58,109,112,48,48,109,bug,steel,3,330,"swarm, hustle, truant",169,generation-v,90,medium,gray,False,False
+633,deino,52,65,50,45,50,38,dark,dragon,8,173,hustle,60,generation-v,45,slow,blue,False,False
+634,zweilous,72,85,70,65,70,58,dark,dragon,14,500,hustle,147,generation-v,45,slow,blue,False,False
+635,hydreigon,92,105,90,125,90,98,dark,dragon,18,1600,levitate,270,generation-v,45,slow,blue,False,False
+636,larvesta,55,85,55,50,55,60,bug,fire,11,288,"flame-body, swarm",72,generation-v,45,slow,white,False,False
+637,volcarona,85,60,65,135,105,100,bug,fire,16,460,"flame-body, swarm",248,generation-v,15,slow,white,False,False
+638,cobalion,91,90,129,90,72,108,steel,fighting,21,2500,justified,261,generation-v,3,slow,blue,True,False
+639,terrakion,91,129,90,72,90,108,rock,fighting,19,2600,justified,261,generation-v,3,slow,gray,True,False
+640,virizion,91,90,72,90,129,108,grass,fighting,20,2000,justified,261,generation-v,3,slow,green,True,False
+641,tornadus-incarnate,79,115,70,125,80,111,flying,,15,630,"prankster, defiant",261,generation-v,3,slow,green,True,False
+642,thundurus-incarnate,79,115,70,125,80,111,electric,flying,15,610,"prankster, defiant",261,generation-v,3,slow,blue,True,False
+643,reshiram,100,120,100,150,120,90,dragon,fire,32,3300,turboblaze,306,generation-v,3,slow,white,True,False
+644,zekrom,100,150,120,120,100,90,dragon,electric,29,3450,teravolt,306,generation-v,3,slow,black,True,False
+645,landorus-incarnate,89,125,90,115,80,101,ground,flying,15,680,"sand-force, sheer-force",270,generation-v,3,slow,brown,True,False
+646,kyurem,125,130,90,130,90,95,dragon,ice,30,3250,pressure,297,generation-v,3,slow,gray,True,False
+647,keldeo-ordinary,91,72,90,129,90,108,water,fighting,14,485,justified,261,generation-v,3,slow,yellow,False,True
+648,meloetta-aria,100,77,77,128,128,90,normal,psychic,6,65,serene-grace,270,generation-v,3,slow,white,False,True
+649,genesect,71,120,95,120,95,99,bug,steel,15,825,download,270,generation-v,3,slow,purple,False,True
+650,chespin,56,61,65,48,45,38,grass,,4,90,"overgrow, bulletproof",63,generation-vi,45,medium-slow,green,False,False
+651,quilladin,61,78,95,56,58,57,grass,,7,290,"overgrow, bulletproof",142,generation-vi,45,medium-slow,green,False,False
+652,chesnaught,88,107,122,74,75,64,grass,fighting,16,900,"overgrow, bulletproof",239,generation-vi,45,medium-slow,green,False,False
+653,fennekin,40,45,40,62,60,60,fire,,4,94,"blaze, magician",61,generation-vi,45,medium-slow,red,False,False
+654,braixen,59,59,58,90,70,73,fire,,10,145,"blaze, magician",143,generation-vi,45,medium-slow,red,False,False
+655,delphox,75,69,72,114,100,104,fire,psychic,15,390,"blaze, magician",240,generation-vi,45,medium-slow,red,False,False
+656,froakie,41,56,40,62,44,71,water,,3,70,"torrent, protean",63,generation-vi,45,medium-slow,blue,False,False
+657,frogadier,54,63,52,83,56,97,water,,6,109,"torrent, protean",142,generation-vi,45,medium-slow,blue,False,False
+658,greninja,72,95,67,103,71,122,water,dark,15,400,"torrent, protean",239,generation-vi,45,medium-slow,blue,False,False
+659,bunnelby,38,36,38,32,36,57,normal,,4,50,"pickup, cheek-pouch, huge-power",47,generation-vi,255,medium,brown,False,False
+660,diggersby,85,56,77,50,77,78,normal,ground,10,424,"pickup, cheek-pouch, huge-power",148,generation-vi,127,medium,brown,False,False
+661,fletchling,45,50,43,40,38,62,normal,flying,3,17,"big-pecks, gale-wings",56,generation-vi,255,medium-slow,red,False,False
+662,fletchinder,62,73,55,56,52,84,fire,flying,7,160,"flame-body, gale-wings",134,generation-vi,120,medium-slow,red,False,False
+663,talonflame,78,81,71,74,69,126,fire,flying,12,245,"flame-body, gale-wings",175,generation-vi,45,medium-slow,red,False,False
+664,scatterbug,38,35,40,27,25,35,bug,,3,25,"shield-dust, compound-eyes, friend-guard",40,generation-vi,255,medium,black,False,False
+665,spewpa,45,22,60,27,30,29,bug,,3,84,"shed-skin, friend-guard",75,generation-vi,120,medium,black,False,False
+666,vivillon,80,52,50,90,50,89,bug,flying,12,170,"shield-dust, compound-eyes, friend-guard",185,generation-vi,45,medium,white,False,False
+667,litleo,62,50,58,73,54,72,fire,normal,6,135,"rivalry, unnerve, moxie",74,generation-vi,220,medium-slow,brown,False,False
+668,pyroar,86,68,72,109,66,106,fire,normal,15,815,"rivalry, unnerve, moxie",177,generation-vi,65,medium-slow,brown,False,False
+669,flabebe,44,38,39,61,79,42,fairy,,1,1,"flower-veil, symbiosis",61,generation-vi,225,medium,white,False,False
+670,floette,54,45,47,75,98,52,fairy,,2,9,"flower-veil, symbiosis",130,generation-vi,120,medium,white,False,False
+671,florges,78,65,68,112,154,75,fairy,,11,100,"flower-veil, symbiosis",248,generation-vi,45,medium,white,False,False
+672,skiddo,66,65,48,62,57,52,grass,,9,310,"sap-sipper, grass-pelt",70,generation-vi,200,medium,brown,False,False
+673,gogoat,123,100,62,97,81,68,grass,,17,910,"sap-sipper, grass-pelt",186,generation-vi,45,medium,brown,False,False
+674,pancham,67,82,62,46,48,43,fighting,,6,80,"iron-fist, mold-breaker, scrappy",70,generation-vi,220,medium,white,False,False
+675,pangoro,95,124,78,69,71,58,fighting,dark,21,1360,"iron-fist, mold-breaker, scrappy",173,generation-vi,65,medium,white,False,False
+676,furfrou,75,80,60,65,90,102,normal,,12,280,fur-coat,165,generation-vi,160,medium,white,False,False
+677,espurr,62,48,54,63,60,68,psychic,,3,35,"keen-eye, infiltrator, own-tempo",71,generation-vi,190,medium,gray,False,False
+678,meowstic-male,74,48,76,83,81,104,psychic,,6,85,"keen-eye, infiltrator, prankster",163,generation-vi,75,medium,blue,False,False
+679,honedge,45,80,100,35,37,28,steel,ghost,8,20,no-guard,65,generation-vi,180,medium,brown,False,False
+680,doublade,59,110,150,45,49,35,steel,ghost,8,45,no-guard,157,generation-vi,90,medium,brown,False,False
+681,aegislash-shield,60,50,140,50,140,60,steel,ghost,17,530,stance-change,234,generation-vi,45,medium,brown,False,False
+682,spritzee,78,52,60,63,65,23,fairy,,2,5,"healer, aroma-veil",68,generation-vi,200,medium,pink,False,False
+683,aromatisse,101,72,72,99,89,29,fairy,,8,155,"healer, aroma-veil",162,generation-vi,140,medium,pink,False,False
+684,swirlix,62,48,66,59,57,49,fairy,,4,35,"sweet-veil, unburden",68,generation-vi,200,medium,white,False,False
+685,slurpuff,82,80,86,85,75,72,fairy,,8,50,"sweet-veil, unburden",168,generation-vi,140,medium,white,False,False
+686,inkay,53,54,53,37,46,45,dark,psychic,4,35,"contrary, suction-cups, infiltrator",58,generation-vi,190,medium,blue,False,False
+687,malamar,86,92,88,68,75,73,dark,psychic,15,470,"contrary, suction-cups, infiltrator",169,generation-vi,80,medium,blue,False,False
+688,binacle,42,52,67,39,56,50,rock,water,5,310,"tough-claws, sniper, pickpocket",61,generation-vi,120,medium,brown,False,False
+689,barbaracle,72,105,115,54,86,68,rock,water,13,960,"tough-claws, sniper, pickpocket",175,generation-vi,45,medium,brown,False,False
+690,skrelp,50,60,60,60,60,30,poison,water,5,73,"poison-point, poison-touch, adaptability",64,generation-vi,225,medium,brown,False,False
+691,dragalge,65,75,90,97,123,44,poison,dragon,18,815,"poison-point, poison-touch, adaptability",173,generation-vi,55,medium,brown,False,False
+692,clauncher,50,53,62,58,63,44,water,,5,83,mega-launcher,66,generation-vi,225,slow,blue,False,False
+693,clawitzer,71,73,88,120,89,59,water,,13,353,mega-launcher,100,generation-vi,55,slow,blue,False,False
+694,helioptile,44,38,33,61,43,70,electric,normal,5,60,"dry-skin, sand-veil, solar-power",58,generation-vi,190,medium,yellow,False,False
+695,heliolisk,62,55,52,109,94,109,electric,normal,10,210,"dry-skin, sand-veil, solar-power",168,generation-vi,75,medium,yellow,False,False
+696,tyrunt,58,89,77,45,45,48,rock,dragon,8,260,"strong-jaw, sturdy",72,generation-vi,45,medium,brown,False,False
+697,tyrantrum,82,121,119,69,59,71,rock,dragon,25,2700,"strong-jaw, rock-head",182,generation-vi,45,medium,red,False,False
+698,amaura,77,59,50,67,63,46,rock,ice,13,252,"refrigerate, snow-warning",72,generation-vi,45,medium,blue,False,False
+699,aurorus,123,77,72,99,92,58,rock,ice,27,2250,"refrigerate, snow-warning",104,generation-vi,45,medium,blue,False,False
+700,sylveon,95,65,65,110,130,60,fairy,,10,235,"cute-charm, pixilate",184,generation-vi,45,medium,pink,False,False
+701,hawlucha,78,92,75,74,63,118,fighting,flying,8,215,"limber, unburden, mold-breaker",175,generation-vi,100,medium,green,False,False
+702,dedenne,67,58,57,81,67,101,electric,fairy,2,22,"cheek-pouch, pickup, plus",151,generation-vi,180,medium,yellow,False,False
+703,carbink,50,50,150,50,150,50,rock,fairy,3,57,"clear-body, sturdy",100,generation-vi,60,slow,gray,False,False
+704,goomy,45,50,35,55,75,40,dragon,,3,28,"sap-sipper, hydration, gooey",60,generation-vi,45,slow,purple,False,False
+705,sliggoo,68,75,53,83,113,60,dragon,,8,175,"sap-sipper, hydration, gooey",158,generation-vi,45,slow,purple,False,False
+706,goodra,90,100,70,110,150,80,dragon,,20,1505,"sap-sipper, hydration, gooey",270,generation-vi,45,slow,purple,False,False
+707,klefki,57,80,91,80,87,75,steel,fairy,2,30,"prankster, magician",165,generation-vi,75,fast,gray,False,False
+708,phantump,43,70,48,50,60,38,ghost,grass,4,70,"natural-cure, frisk, harvest",62,generation-vi,120,medium,brown,False,False
+709,trevenant,85,110,76,65,82,56,ghost,grass,15,710,"natural-cure, frisk, harvest",166,generation-vi,60,medium,brown,False,False
+710,pumpkaboo-average,49,66,70,44,55,51,ghost,grass,4,50,"pickup, frisk, insomnia",67,generation-vi,120,medium,brown,False,False
+711,gourgeist-average,65,90,122,58,75,84,ghost,grass,9,125,"pickup, frisk, insomnia",173,generation-vi,60,medium,brown,False,False
+712,bergmite,55,69,85,32,35,28,ice,,10,995,"own-tempo, ice-body, sturdy",61,generation-vi,190,medium,blue,False,False
+713,avalugg,95,117,184,44,46,28,ice,,20,5050,"own-tempo, ice-body, sturdy",180,generation-vi,55,medium,blue,False,False
+714,noibat,40,30,35,45,40,55,flying,dragon,5,80,"frisk, infiltrator, telepathy",49,generation-vi,190,medium,purple,False,False
+715,noivern,85,70,80,97,80,123,flying,dragon,15,850,"frisk, infiltrator, telepathy",187,generation-vi,45,medium,purple,False,False
+716,xerneas,126,131,95,131,98,99,fairy,,30,2150,fairy-aura,306,generation-vi,45,slow,blue,True,False
+717,yveltal,126,131,95,131,98,99,dark,flying,58,2030,dark-aura,306,generation-vi,45,slow,red,True,False
+718,zygarde-50,108,100,121,81,95,95,dragon,ground,50,3050,aura-break,270,generation-vi,3,slow,green,True,False
+719,diancie,50,100,150,100,150,50,rock,fairy,7,88,clear-body,270,generation-vi,3,slow,pink,False,True
+720,hoopa,80,110,60,150,130,70,psychic,ghost,5,90,magician,270,generation-vi,3,slow,purple,False,True
+721,volcanion,80,110,120,130,90,70,fire,water,17,1950,water-absorb,270,generation-vi,3,slow,brown,False,True
+722,rowlet,68,55,55,50,50,42,grass,flying,3,15,"overgrow, long-reach",64,generation-vii,45,medium-slow,brown,False,False
+723,dartrix,78,75,75,70,70,52,grass,flying,7,160,"overgrow, long-reach",147,generation-vii,45,medium-slow,brown,False,False
+724,decidueye,78,107,75,100,100,70,grass,ghost,16,366,"overgrow, long-reach",239,generation-vii,45,medium-slow,brown,False,False
+725,litten,45,65,40,60,40,70,fire,,4,43,"blaze, intimidate",64,generation-vii,45,medium-slow,red,False,False
+726,torracat,65,85,50,80,50,90,fire,,7,250,"blaze, intimidate",147,generation-vii,45,medium-slow,red,False,False
+727,incineroar,95,115,90,80,90,60,fire,dark,18,830,"blaze, intimidate",239,generation-vii,45,medium-slow,red,False,False
+728,popplio,50,54,54,66,56,40,water,,4,75,"torrent, liquid-voice",64,generation-vii,45,medium-slow,blue,False,False
+729,brionne,60,69,69,91,81,50,water,,6,175,"torrent, liquid-voice",147,generation-vii,45,medium-slow,blue,False,False
+730,primarina,80,74,74,126,116,60,water,fairy,18,440,"torrent, liquid-voice",239,generation-vii,45,medium-slow,blue,False,False
+731,pikipek,35,75,30,30,30,65,normal,flying,3,12,"keen-eye, skill-link, pickup",53,generation-vii,255,medium,black,False,False
+732,trumbeak,55,85,50,40,50,75,normal,flying,6,148,"keen-eye, skill-link, pickup",124,generation-vii,120,medium,black,False,False
+733,toucannon,80,120,75,75,75,60,normal,flying,11,260,"keen-eye, skill-link, sheer-force",218,generation-vii,45,medium,black,False,False
+734,yungoos,48,70,30,30,30,45,normal,,4,60,"stakeout, strong-jaw, adaptability",51,generation-vii,255,medium,brown,False,False
+735,gumshoos,88,110,60,55,60,45,normal,,7,142,"stakeout, strong-jaw, adaptability",146,generation-vii,127,medium,brown,False,False
+736,grubbin,47,62,45,55,45,46,bug,,4,44,swarm,60,generation-vii,255,medium,gray,False,False
+737,charjabug,57,82,95,55,75,36,bug,electric,5,105,battery,140,generation-vii,120,medium,green,False,False
+738,vikavolt,77,70,90,145,75,43,bug,electric,15,450,levitate,225,generation-vii,45,medium,blue,False,False
+739,crabrawler,47,82,57,42,47,63,fighting,,6,70,"hyper-cutter, iron-fist, anger-point",68,generation-vii,225,medium,purple,False,False
+740,crabominable,97,132,77,62,67,43,fighting,ice,17,1800,"hyper-cutter, iron-fist, anger-point",167,generation-vii,60,medium,white,False,False
+741,oricorio-baile,75,70,70,98,70,93,fire,flying,6,34,dancer,167,generation-vii,45,medium,red,False,False
+742,cutiefly,40,45,40,55,40,84,bug,fairy,1,2,"honey-gather, shield-dust, sweet-veil",61,generation-vii,190,medium,yellow,False,False
+743,ribombee,60,55,60,95,70,124,bug,fairy,2,5,"honey-gather, shield-dust, sweet-veil",162,generation-vii,75,medium,yellow,False,False
+744,rockruff,45,65,40,30,40,60,rock,,5,92,"keen-eye, vital-spirit, steadfast",56,generation-vii,190,medium,brown,False,False
+745,lycanroc-midday,75,115,65,55,65,112,rock,,8,250,"keen-eye, sand-rush, steadfast",170,generation-vii,90,medium,brown,False,False
+746,wishiwashi-solo,45,20,20,25,25,40,water,,2,3,schooling,61,generation-vii,60,fast,blue,False,False
+747,mareanie,50,53,62,43,52,45,poison,water,4,80,"merciless, limber, regenerator",61,generation-vii,190,medium,blue,False,False
+748,toxapex,50,63,152,53,142,35,poison,water,7,145,"merciless, limber, regenerator",173,generation-vii,75,medium,blue,False,False
+749,mudbray,70,100,70,45,55,45,ground,,10,1100,"own-tempo, stamina, inner-focus",77,generation-vii,190,medium,brown,False,False
+750,mudsdale,100,125,100,55,85,35,ground,,25,9200,"own-tempo, stamina, inner-focus",175,generation-vii,60,medium,brown,False,False
+751,dewpider,38,40,52,40,72,27,water,bug,3,40,"water-bubble, water-absorb",54,generation-vii,200,medium,green,False,False
+752,araquanid,68,70,92,50,132,42,water,bug,18,820,"water-bubble, water-absorb",159,generation-vii,100,medium,green,False,False
+753,fomantis,40,55,35,50,35,35,grass,,3,15,"leaf-guard, contrary",50,generation-vii,190,medium,pink,False,False
+754,lurantis,70,105,90,80,90,45,grass,,9,185,"leaf-guard, contrary",168,generation-vii,75,medium,pink,False,False
+755,morelull,40,35,55,65,75,15,grass,fairy,2,15,"illuminate, effect-spore, rain-dish",57,generation-vii,190,medium,purple,False,False
+756,shiinotic,60,45,80,90,100,30,grass,fairy,10,115,"illuminate, effect-spore, rain-dish",142,generation-vii,75,medium,purple,False,False
+757,salandit,48,44,40,71,40,77,poison,fire,6,48,"corrosion, oblivious",64,generation-vii,120,medium,black,False,False
+758,salazzle,68,64,60,111,60,117,poison,fire,12,222,"corrosion, oblivious",168,generation-vii,45,medium,black,False,False
+759,stufful,70,75,50,45,50,50,normal,fighting,5,68,"fluffy, klutz, cute-charm",68,generation-vii,140,medium,pink,False,False
+760,bewear,120,125,80,55,60,60,normal,fighting,21,1350,"fluffy, klutz, unnerve",175,generation-vii,70,medium,pink,False,False
+761,bounsweet,42,30,38,30,38,32,grass,,3,32,"leaf-guard, oblivious, sweet-veil",42,generation-vii,235,medium-slow,purple,False,False
+762,steenee,52,40,48,40,48,62,grass,,7,82,"leaf-guard, oblivious, sweet-veil",102,generation-vii,120,medium-slow,purple,False,False
+763,tsareena,72,120,98,50,98,72,grass,,12,214,"leaf-guard, queenly-majesty, sweet-veil",230,generation-vii,45,medium-slow,purple,False,False
+764,comfey,51,52,90,82,110,100,fairy,,1,3,"flower-veil, triage, natural-cure",170,generation-vii,60,fast,green,False,False
+765,oranguru,90,60,80,90,110,60,normal,psychic,15,760,"inner-focus, telepathy, symbiosis",172,generation-vii,45,slow,white,False,False
+766,passimian,100,120,90,40,60,80,fighting,,20,828,"receiver, defiant",172,generation-vii,45,slow,white,False,False
+767,wimpod,25,35,40,20,30,80,bug,water,5,120,wimp-out,46,generation-vii,90,medium,gray,False,False
+768,golisopod,75,125,140,60,90,40,bug,water,20,1080,emergency-exit,186,generation-vii,45,medium,gray,False,False
+769,sandygast,55,55,80,70,45,15,ghost,ground,5,700,"water-compaction, sand-veil",64,generation-vii,140,medium,brown,False,False
+770,palossand,85,75,110,100,75,35,ghost,ground,13,2500,"water-compaction, sand-veil",168,generation-vii,60,medium,brown,False,False
+771,pyukumuku,55,60,130,30,130,5,water,,3,12,"innards-out, unaware",144,generation-vii,60,fast,black,False,False
+772,type-null,95,95,95,95,95,59,normal,,19,1205,battle-armor,107,generation-vii,3,slow,gray,True,False
+773,silvally,95,95,95,95,95,95,normal,,23,1005,rks-system,257,generation-vii,3,slow,gray,True,False
+774,minior-red-meteor,60,60,100,60,100,60,rock,flying,3,400,shields-down,154,generation-vii,30,medium-slow,brown,False,False
+775,komala,65,115,65,75,95,65,normal,,4,199,comatose,168,generation-vii,45,slow,blue,False,False
+776,turtonator,60,78,135,91,85,36,fire,dragon,20,2120,shell-armor,170,generation-vii,70,medium,red,False,False
+777,togedemaru,65,98,63,40,73,96,electric,steel,3,33,"iron-barbs, lightning-rod, sturdy",152,generation-vii,180,medium,gray,False,False
+778,mimikyu-disguised,55,90,80,50,105,96,ghost,fairy,2,7,disguise,167,generation-vii,45,medium,yellow,False,False
+779,bruxish,68,105,70,70,70,92,water,psychic,9,190,"dazzling, strong-jaw, wonder-skin",166,generation-vii,80,medium,pink,False,False
+780,drampa,78,60,85,135,91,36,normal,dragon,30,1850,"berserk, sap-sipper, cloud-nine",170,generation-vii,70,medium,white,False,False
+781,dhelmise,70,131,100,86,90,40,ghost,grass,39,2100,steelworker,181,generation-vii,25,medium,green,False,False
+782,jangmo-o,45,55,65,45,45,45,dragon,,6,297,"bulletproof, soundproof, overcoat",60,generation-vii,45,slow,gray,False,False
+783,hakamo-o,55,75,90,65,70,65,dragon,fighting,12,470,"bulletproof, soundproof, overcoat",147,generation-vii,45,slow,gray,False,False
+784,kommo-o,75,110,125,100,105,85,dragon,fighting,16,782,"bulletproof, soundproof, overcoat",270,generation-vii,45,slow,gray,False,False
+785,tapu-koko,70,115,85,95,75,130,electric,fairy,18,205,"electric-surge, telepathy",257,generation-vii,3,slow,yellow,True,False
+786,tapu-lele,70,85,75,130,115,95,psychic,fairy,12,186,"psychic-surge, telepathy",257,generation-vii,3,slow,pink,True,False
+787,tapu-bulu,70,130,115,85,95,75,grass,fairy,19,455,"grassy-surge, telepathy",257,generation-vii,3,slow,red,True,False
+788,tapu-fini,70,75,115,95,130,85,water,fairy,13,212,"misty-surge, telepathy",257,generation-vii,3,slow,purple,True,False
+789,cosmog,43,29,31,29,31,37,psychic,,2,1,unaware,40,generation-vii,45,slow,blue,True,False
+790,cosmoem,43,29,131,29,131,37,psychic,,1,9999,sturdy,140,generation-vii,45,slow,blue,True,False
+791,solgaleo,137,137,107,113,89,97,psychic,steel,34,2300,full-metal-body,306,generation-vii,45,slow,white,True,False
+792,lunala,137,113,89,137,107,97,psychic,ghost,40,1200,shadow-shield,306,generation-vii,45,slow,purple,True,False
+793,nihilego,109,53,47,127,131,103,rock,poison,12,555,beast-boost,257,generation-vii,45,slow,white,False,False
+794,buzzwole,107,139,139,53,53,79,bug,fighting,24,3336,beast-boost,257,generation-vii,45,slow,red,False,False
+795,pheromosa,71,137,37,137,37,151,bug,fighting,18,250,beast-boost,257,generation-vii,45,slow,white,False,False
+796,xurkitree,83,89,71,173,71,83,electric,,38,1000,beast-boost,257,generation-vii,45,slow,black,False,False
+797,celesteela,97,101,103,107,101,61,steel,flying,92,9999,beast-boost,257,generation-vii,45,slow,green,False,False
+798,kartana,59,181,131,59,31,109,grass,steel,3,1,beast-boost,257,generation-vii,45,slow,white,False,False
+799,guzzlord,223,101,53,97,53,43,dark,dragon,55,8880,beast-boost,257,generation-vii,45,slow,black,False,False
+800,necrozma,97,107,101,127,89,79,psychic,,24,2300,prism-armor,270,generation-vii,255,slow,black,True,False
+801,magearna,80,95,115,130,115,65,steel,fairy,10,805,soul-heart,270,generation-vii,3,slow,gray,False,True
+802,marshadow,90,125,80,90,90,125,fighting,ghost,7,222,technician,270,generation-vii,3,slow,gray,False,True
+803,poipole,67,73,67,73,67,73,poison,,6,18,beast-boost,189,generation-vii,45,slow,purple,False,False
+804,naganadel,73,73,73,127,73,121,poison,dragon,36,1500,beast-boost,243,generation-vii,45,slow,purple,False,False
+805,stakataka,61,131,211,53,101,13,rock,steel,55,8200,beast-boost,257,generation-vii,30,slow,gray,False,False
+806,blacephalon,53,127,53,151,79,107,fire,ghost,18,130,beast-boost,257,generation-vii,30,slow,white,False,False
+807,zeraora,88,112,75,102,80,143,electric,,15,445,volt-absorb,270,generation-vii,3,slow,yellow,False,True
+808,meltan,46,65,65,55,35,34,steel,,2,80,magnet-pull,135,generation-vii,3,slow,gray,False,True
+809,melmetal,135,143,143,80,65,34,steel,,25,8000,iron-fist,270,generation-vii,3,slow,gray,False,True
+810,grookey,50,65,50,40,40,65,grass,,3,50,"overgrow, grassy-surge",62,generation-viii,45,medium-slow,green,False,False
+811,thwackey,70,85,70,55,60,80,grass,,7,140,"overgrow, grassy-surge",147,generation-viii,45,medium-slow,green,False,False
+812,rillaboom,100,125,90,60,70,85,grass,,21,900,"overgrow, grassy-surge",265,generation-viii,45,medium-slow,green,False,False
+813,scorbunny,50,71,40,40,40,69,fire,,3,45,"blaze, libero",62,generation-viii,45,medium-slow,white,False,False
+814,raboot,65,86,60,55,60,94,fire,,6,90,"blaze, libero",147,generation-viii,45,medium-slow,gray,False,False
+815,cinderace,80,116,75,65,75,119,fire,,14,330,"blaze, libero",265,generation-viii,45,medium-slow,white,False,False
+816,sobble,50,40,40,70,40,70,water,,3,40,"torrent, sniper",62,generation-viii,45,medium-slow,blue,False,False
+817,drizzile,65,60,55,95,55,90,water,,7,115,"torrent, sniper",147,generation-viii,45,medium-slow,blue,False,False
+818,inteleon,70,85,65,125,65,120,water,,19,452,"torrent, sniper",265,generation-viii,45,medium-slow,blue,False,False
+819,skwovet,70,55,55,35,35,25,normal,,3,25,"cheek-pouch, gluttony",55,generation-viii,255,medium,brown,False,False
+820,greedent,120,95,95,55,75,20,normal,,6,60,"cheek-pouch, gluttony",161,generation-viii,90,medium,brown,False,False
+821,rookidee,38,47,35,33,35,57,flying,,2,18,"keen-eye, unnerve, big-pecks",49,generation-viii,255,medium-slow,blue,False,False
+822,corvisquire,68,67,55,43,55,77,flying,,8,160,"keen-eye, unnerve, big-pecks",128,generation-viii,120,medium-slow,blue,False,False
+823,corviknight,98,87,105,53,85,67,flying,steel,22,750,"pressure, unnerve, mirror-armor",248,generation-viii,45,medium-slow,purple,False,False
+824,blipbug,25,20,20,25,45,45,bug,,4,80,"swarm, compound-eyes, telepathy",36,generation-viii,255,medium,blue,False,False
+825,dottler,50,35,80,50,90,30,bug,psychic,4,195,"swarm, compound-eyes, telepathy",117,generation-viii,120,medium,yellow,False,False
+826,orbeetle,60,45,110,80,120,90,bug,psychic,4,408,"swarm, frisk, telepathy",253,generation-viii,45,medium,red,False,False
+827,nickit,40,28,28,47,52,50,dark,,6,89,"run-away, unburden, stakeout",49,generation-viii,255,fast,brown,False,False
+828,thievul,70,58,58,87,92,90,dark,,12,199,"run-away, unburden, stakeout",159,generation-viii,127,fast,brown,False,False
+829,gossifleur,40,40,60,40,60,10,grass,,4,22,"cotton-down, regenerator, effect-spore",50,generation-viii,190,medium,green,False,False
+830,eldegoss,60,50,90,80,120,60,grass,,5,25,"cotton-down, regenerator, effect-spore",161,generation-viii,75,medium,green,False,False
+831,wooloo,42,40,55,40,45,48,normal,,6,60,"fluffy, run-away, bulletproof",122,generation-viii,255,medium,white,False,False
+832,dubwool,72,80,100,60,90,88,normal,,13,430,"fluffy, steadfast, bulletproof",172,generation-viii,127,medium,white,False,False
+833,chewtle,50,64,50,38,38,44,water,,3,85,"strong-jaw, shell-armor, swift-swim",57,generation-viii,255,medium,green,False,False
+834,drednaw,90,115,90,48,68,74,water,rock,10,1155,"strong-jaw, shell-armor, swift-swim",170,generation-viii,75,medium,green,False,False
+835,yamper,59,45,50,40,50,26,electric,,3,135,"ball-fetch, rattled",54,generation-viii,255,fast,yellow,False,False
+836,boltund,69,90,60,90,60,121,electric,,10,340,"strong-jaw, competitive",172,generation-viii,45,fast,yellow,False,False
+837,rolycoly,30,40,50,40,50,30,rock,,3,120,"steam-engine, heatproof, flash-fire",48,generation-viii,255,medium-slow,black,False,False
+838,carkol,80,60,90,60,70,50,rock,fire,11,780,"steam-engine, flame-body, flash-fire",144,generation-viii,120,medium-slow,black,False,False
+839,coalossal,110,80,120,80,90,30,rock,fire,28,3105,"steam-engine, flame-body, flash-fire",255,generation-viii,45,medium-slow,black,False,False
+840,applin,40,40,80,40,40,20,grass,dragon,2,5,"ripen, gluttony, bulletproof",52,generation-viii,255,slow-then-very-fast,green,False,False
+841,flapple,70,110,80,95,60,70,grass,dragon,3,10,"ripen, gluttony, hustle",170,generation-viii,45,slow-then-very-fast,green,False,False
+842,appletun,110,85,80,100,80,30,grass,dragon,4,130,"ripen, gluttony, thick-fat",170,generation-viii,45,slow-then-very-fast,green,False,False
+843,silicobra,52,57,75,35,50,46,ground,,22,76,"sand-spit, shed-skin, sand-veil",63,generation-viii,255,medium,green,False,False
+844,sandaconda,72,107,125,65,70,71,ground,,38,655,"sand-spit, shed-skin, sand-veil",179,generation-viii,120,medium,green,False,False
+845,cramorant,70,85,55,85,95,85,flying,water,8,180,gulp-missile,166,generation-viii,45,medium,blue,False,False
+846,arrokuda,41,63,40,40,30,66,water,,5,10,"swift-swim, propeller-tail",56,generation-viii,255,slow,brown,False,False
+847,barraskewda,61,123,60,60,50,136,water,,13,300,"swift-swim, propeller-tail",172,generation-viii,60,slow,brown,False,False
+848,toxel,40,38,35,54,35,40,electric,poison,4,110,"rattled, static, klutz",48,generation-viii,75,medium-slow,purple,False,False
+849,toxtricity-amped,75,98,70,114,70,75,electric,poison,16,400,"punk-rock, plus, technician",176,generation-viii,45,medium-slow,purple,False,False
+850,sizzlipede,50,65,45,50,50,45,fire,bug,7,10,"flash-fire, white-smoke, flame-body",61,generation-viii,190,medium,red,False,False
+851,centiskorch,100,115,65,90,90,65,fire,bug,30,1200,"flash-fire, white-smoke, flame-body",184,generation-viii,75,medium,red,False,False
+852,clobbopus,50,68,60,50,50,32,fighting,,6,40,"limber, technician",62,generation-viii,180,medium-slow,brown,False,False
+853,grapploct,80,118,90,70,80,42,fighting,,16,390,"limber, technician",168,generation-viii,45,medium-slow,blue,False,False
+854,sinistea,40,45,45,74,54,50,ghost,,1,2,"weak-armor, cursed-body",62,generation-viii,120,medium,purple,False,False
+855,polteageist,60,65,65,134,114,70,ghost,,2,4,"weak-armor, cursed-body",178,generation-viii,60,medium,purple,False,False
+856,hatenna,42,30,45,56,53,39,psychic,,4,34,"healer, anticipation, magic-bounce",53,generation-viii,235,slow,pink,False,False
+857,hattrem,57,40,65,86,73,49,psychic,,6,48,"healer, anticipation, magic-bounce",130,generation-viii,120,slow,pink,False,False
+858,hatterene,57,90,95,136,103,29,psychic,fairy,21,51,"healer, anticipation, magic-bounce",255,generation-viii,45,slow,pink,False,False
+859,impidimp,45,45,30,55,40,50,dark,fairy,4,55,"prankster, frisk, pickpocket",53,generation-viii,255,medium,pink,False,False
+860,morgrem,65,60,45,75,55,70,dark,fairy,8,125,"prankster, frisk, pickpocket",130,generation-viii,120,medium,pink,False,False
+861,grimmsnarl,95,120,65,95,75,60,dark,fairy,15,610,"prankster, frisk, pickpocket",255,generation-viii,45,medium,purple,False,False
+862,obstagoon,93,90,101,60,81,95,dark,normal,16,460,"reckless, guts, defiant",260,generation-viii,45,medium,gray,False,False
+863,perrserker,70,110,100,50,60,50,steel,,8,280,"battle-armor, tough-claws, steely-spirit",154,generation-viii,90,medium,brown,False,False
+864,cursola,60,95,50,145,130,30,ghost,,10,4,"weak-armor, perish-body",179,generation-viii,30,fast,white,False,False
+865,sirfetchd,62,135,95,68,82,65,fighting,,8,1170,"steadfast, scrappy",177,generation-viii,45,medium,white,False,False
+866,mr-rime,80,85,75,110,100,70,ice,psychic,15,582,"tangled-feet, screen-cleaner, ice-body",182,generation-viii,45,medium,purple,False,False
+867,runerigus,58,95,145,50,105,30,ground,ghost,16,666,wandering-spirit,169,generation-viii,90,medium,gray,False,False
+868,milcery,45,40,40,50,61,34,fairy,,2,3,"sweet-veil, aroma-veil",54,generation-viii,200,medium,white,False,False
+869,alcremie,65,60,75,110,121,64,fairy,,3,5,"sweet-veil, aroma-veil",173,generation-viii,100,medium,white,False,False
+870,falinks,65,100,100,70,60,75,fighting,,30,620,"battle-armor, defiant",165,generation-viii,45,medium,yellow,False,False
+871,pincurchin,48,101,95,91,85,15,electric,,3,10,"lightning-rod, electric-surge",152,generation-viii,75,medium,purple,False,False
+872,snom,30,25,35,45,30,20,ice,bug,3,38,"shield-dust, ice-scales",37,generation-viii,190,medium,white,False,False
+873,frosmoth,70,65,60,125,90,65,ice,bug,13,420,"shield-dust, ice-scales",166,generation-viii,75,medium,white,False,False
+874,stonjourner,100,125,135,20,20,70,rock,,25,5200,power-spot,165,generation-viii,60,slow,gray,False,False
+875,eiscue-ice,75,80,110,65,90,50,ice,,14,890,ice-face,165,generation-viii,60,slow,blue,False,False
+876,indeedee-male,60,65,55,105,95,95,psychic,normal,9,280,"inner-focus, synchronize, psychic-surge",166,generation-viii,30,fast,purple,False,False
+877,morpeko-full-belly,58,95,58,70,58,97,electric,dark,3,30,hunger-switch,153,generation-viii,180,medium,yellow,False,False
+878,cufant,72,80,49,40,49,40,steel,,12,1000,"sheer-force, heavy-metal",66,generation-viii,190,medium,yellow,False,False
+879,copperajah,122,130,69,80,69,30,steel,,30,6500,"sheer-force, heavy-metal",175,generation-viii,90,medium,green,False,False
+880,dracozolt,90,100,90,80,70,75,electric,dragon,18,1900,"volt-absorb, hustle, sand-rush",177,generation-viii,45,slow,green,False,False
+881,arctozolt,90,100,90,90,80,55,electric,ice,23,1500,"volt-absorb, static, slush-rush",177,generation-viii,45,slow,blue,False,False
+882,dracovish,90,90,100,70,80,75,water,dragon,23,2150,"water-absorb, strong-jaw, sand-rush",177,generation-viii,45,slow,green,False,False
+883,arctovish,90,90,100,80,90,55,water,ice,20,1750,"water-absorb, ice-body, slush-rush",177,generation-viii,45,slow,blue,False,False
+884,duraludon,70,95,115,120,50,85,steel,dragon,18,400,"light-metal, heavy-metal, stalwart",187,generation-viii,45,medium,white,False,False
+885,dreepy,28,60,30,40,30,82,dragon,ghost,5,20,"clear-body, infiltrator, cursed-body",54,generation-viii,45,slow,green,False,False
+886,drakloak,68,80,50,60,50,102,dragon,ghost,14,110,"clear-body, infiltrator, cursed-body",144,generation-viii,45,slow,green,False,False
+887,dragapult,88,120,75,100,75,142,dragon,ghost,30,500,"clear-body, infiltrator, cursed-body",300,generation-viii,45,slow,green,False,False
+888,zacian,92,120,115,80,115,138,fairy,,28,1100,intrepid-sword,335,generation-viii,10,slow,blue,True,False
+889,zamazenta,92,120,115,80,115,138,fighting,,29,2100,dauntless-shield,335,generation-viii,10,slow,red,True,False
+890,eternatus,140,85,95,145,95,130,poison,dragon,200,9500,pressure,345,generation-viii,255,slow,purple,True,False
+891,kubfu,60,90,60,53,50,72,fighting,,6,120,inner-focus,77,generation-viii,3,slow,gray,True,False
+892,urshifu-single-strike,100,130,100,63,60,97,fighting,dark,19,1050,unseen-fist,275,generation-viii,3,slow,gray,True,False
+893,zarude,105,120,105,70,95,105,dark,grass,18,700,leaf-guard,300,generation-viii,3,slow,green,False,True
+894,regieleki,80,100,50,100,50,200,electric,,12,1450,transistor,290,generation-viii,3,slow,yellow,True,False
+895,regidrago,200,100,50,100,50,80,dragon,,21,2000,dragons-maw,290,generation-viii,3,slow,green,True,False
+896,glastrier,100,145,130,65,110,30,ice,,22,8000,chilling-neigh,290,generation-viii,3,slow,white,True,False
+897,spectrier,100,65,60,145,80,130,ghost,,20,445,grim-neigh,290,generation-viii,3,slow,black,True,False
+898,calyrex,100,80,80,80,80,80,psychic,grass,11,77,unnerve,250,generation-viii,3,slow,green,True,False
+899,wyrdeer,103,105,72,105,75,65,normal,psychic,18,951,"intimidate, frisk, sap-sipper",263,generation-viii,135,slow,gray,False,False
+900,kleavor,70,135,95,45,70,85,bug,rock,18,890,"swarm, sheer-force, sharpness",175,generation-viii,115,medium,brown,False,False
+901,ursaluna,130,140,105,45,80,50,ground,normal,24,2900,"guts, bulletproof, unnerve",275,generation-viii,75,medium,brown,False,False
+902,basculegion-male,120,112,65,80,75,78,water,ghost,30,1100,"swift-swim, adaptability, mold-breaker",265,generation-viii,135,medium,green,False,False
+903,sneasler,80,130,60,40,80,120,fighting,poison,13,430,"pressure, unburden, poison-touch",102,generation-viii,135,medium-slow,gray,False,False
+904,overqwil,85,115,95,65,65,85,dark,poison,25,605,"poison-point, swift-swim, intimidate",179,generation-viii,135,medium,black,False,False
+905,enamorus-incarnate,74,115,70,135,80,106,fairy,flying,16,480,"cute-charm, contrary",116,generation-viii,3,slow,pink,True,False
+906,sprigatito,40,61,54,45,45,65,grass,,4,41,"overgrow, protean",62,generation-ix,45,medium-slow,green,False,False
+907,floragato,61,80,63,60,63,83,grass,,9,122,"overgrow, protean",144,generation-ix,45,medium-slow,green,False,False
+908,meowscarada,76,110,70,81,70,123,grass,dark,15,312,"overgrow, protean",265,generation-ix,45,medium-slow,green,False,False
+909,fuecoco,67,45,59,63,40,36,fire,,4,98,"blaze, unaware",62,generation-ix,45,medium-slow,red,False,False
+910,crocalor,81,55,78,90,58,49,fire,,10,307,"blaze, unaware",144,generation-ix,45,medium-slow,red,False,False
+911,skeledirge,104,75,100,110,75,66,fire,ghost,16,3265,"blaze, unaware",265,generation-ix,45,medium-slow,red,False,False
+912,quaxly,55,65,45,50,45,50,water,,5,61,"torrent, moxie",62,generation-ix,45,medium-slow,white,False,False
+913,quaxwell,70,85,65,65,60,65,water,,12,215,"torrent, moxie",144,generation-ix,45,medium-slow,blue,False,False
+914,quaquaval,85,120,80,85,75,85,water,fighting,18,619,"torrent, moxie",265,generation-ix,45,medium-slow,blue,False,False
+915,lechonk,54,45,40,35,45,35,normal,,5,102,"aroma-veil, gluttony, thick-fat",51,generation-ix,255,medium,gray,False,False
+916,oinkologne-male,110,100,75,59,80,65,normal,,10,1200,"lingering-aroma, gluttony, thick-fat",171,generation-ix,100,medium,gray,False,False
+917,tarountula,35,41,45,29,40,20,bug,,3,40,"insomnia, stakeout",42,generation-ix,255,slow-then-very-fast,white,False,False
+918,spidops,60,79,92,52,86,35,bug,,10,165,"insomnia, stakeout",141,generation-ix,120,slow-then-very-fast,green,False,False
+919,nymble,33,46,40,21,25,45,bug,,2,10,"swarm, tinted-lens",42,generation-ix,190,medium,gray,False,False
+920,lokix,71,102,78,52,55,92,bug,dark,10,175,"swarm, tinted-lens",158,generation-ix,30,medium,gray,False,False
+921,pawmi,45,50,20,40,25,60,electric,,3,25,"static, natural-cure, iron-fist",48,generation-ix,190,medium,yellow,False,False
+922,pawmo,60,75,40,50,40,85,electric,fighting,4,65,"volt-absorb, natural-cure, iron-fist",123,generation-ix,80,medium,yellow,False,False
+923,pawmot,70,115,70,70,60,105,electric,fighting,9,410,"volt-absorb, natural-cure, iron-fist",245,generation-ix,45,medium,yellow,False,False
+924,tandemaus,50,50,45,40,45,75,normal,,3,18,"run-away, pickup, own-tempo",61,generation-ix,150,fast,white,False,False
+925,maushold-family-of-four,74,75,70,65,75,111,normal,,3,23,"friend-guard, cheek-pouch, technician",165,generation-ix,75,fast,white,False,False
+926,fidough,37,55,70,30,55,65,fairy,,3,109,"own-tempo, klutz",62,generation-ix,190,medium-slow,yellow,False,False
+927,dachsbun,57,80,115,50,80,95,fairy,,5,149,"well-baked-body, aroma-veil",167,generation-ix,90,medium-slow,brown,False,False
+928,smoliv,41,35,45,58,51,30,grass,normal,3,65,"early-bird, harvest",52,generation-ix,255,medium-slow,green,False,False
+929,dolliv,52,53,60,78,78,33,grass,normal,6,119,"early-bird, harvest",124,generation-ix,120,medium-slow,green,False,False
+930,arboliva,78,69,90,125,109,39,grass,normal,14,482,"seed-sower, harvest",255,generation-ix,45,medium-slow,green,False,False
+931,squawkabilly-green-plumage,82,96,51,45,51,92,normal,flying,6,24,"intimidate, hustle, guts",146,generation-ix,190,slow-then-very-fast,green,False,False
+932,nacli,55,55,75,35,35,25,rock,,4,160,"purifying-salt, sturdy, clear-body",56,generation-ix,255,medium-slow,brown,False,False
+933,naclstack,60,60,100,35,65,35,rock,,6,1050,"purifying-salt, sturdy, clear-body",124,generation-ix,120,medium-slow,brown,False,False
+934,garganacl,100,100,130,45,90,35,rock,,23,2400,"purifying-salt, sturdy, clear-body",250,generation-ix,45,medium-slow,brown,False,False
+935,charcadet,40,50,40,50,40,35,fire,,6,105,"flash-fire, flame-body",51,generation-ix,90,slow,red,False,False
+936,armarouge,85,60,100,125,80,75,fire,psychic,15,850,"flash-fire, weak-armor",263,generation-ix,25,slow,red,False,False
+937,ceruledge,75,125,80,60,100,85,fire,ghost,16,620,"flash-fire, weak-armor",263,generation-ix,25,slow,blue,False,False
+938,tadbulb,61,31,41,59,35,45,electric,,3,4,"own-tempo, static, damp",54,generation-ix,190,medium,yellow,False,False
+939,bellibolt,109,64,91,103,83,45,electric,,12,1130,"electromorphosis, static, damp",173,generation-ix,50,medium,green,False,False
+940,wattrel,40,40,35,55,40,70,electric,flying,4,36,"wind-power, volt-absorb, competitive",56,generation-ix,180,medium-slow,black,False,False
+941,kilowattrel,70,70,60,105,60,125,electric,flying,14,386,"wind-power, volt-absorb, competitive",172,generation-ix,90,medium-slow,yellow,False,False
+942,maschiff,60,78,60,40,51,51,dark,,5,160,"intimidate, run-away, stakeout",68,generation-ix,150,medium-slow,brown,False,False
+943,mabosstiff,80,120,90,60,70,85,dark,,11,610,"intimidate, guard-dog, stakeout",177,generation-ix,75,medium-slow,gray,False,False
+944,shroodle,40,65,35,40,35,75,poison,normal,2,7,"unburden, pickpocket, prankster",58,generation-ix,190,medium-slow,gray,False,False
+945,grafaiai,63,95,65,80,72,110,poison,normal,7,272,"unburden, poison-touch, prankster",170,generation-ix,90,medium-slow,gray,False,False
+946,bramblin,40,65,30,45,35,60,grass,ghost,6,6,"wind-rider, infiltrator",55,generation-ix,190,medium,brown,False,False
+947,brambleghast,55,115,70,80,70,90,grass,ghost,12,60,"wind-rider, infiltrator",168,generation-ix,45,medium,brown,False,False
+948,toedscool,40,40,35,50,100,70,ground,grass,9,330,"mycelium-might, mycelium-might",67,generation-ix,190,medium-slow,yellow,False,False
+949,toedscruel,80,70,65,80,120,100,ground,grass,19,580,"mycelium-might, mycelium-might",180,generation-ix,90,medium-slow,black,False,False
+950,klawf,70,100,115,35,55,75,rock,,13,790,"anger-shell, shell-armor, regenerator",158,generation-ix,120,medium,red,False,False
+951,capsakid,50,62,40,62,40,50,grass,,3,30,"chlorophyll, insomnia, klutz",61,generation-ix,190,medium,green,False,False
+952,scovillain,65,108,65,108,65,75,grass,fire,9,150,"chlorophyll, insomnia, moody",170,generation-ix,75,medium,green,False,False
+953,rellor,41,50,60,31,58,30,bug,,2,10,"compound-eyes, shed-skin",54,generation-ix,190,fast,brown,False,False
+954,rabsca,75,50,85,115,100,45,bug,psychic,3,35,"synchronize, telepathy",165,generation-ix,45,fast,green,False,False
+955,flittle,30,35,30,55,30,75,psychic,,2,15,"anticipation, frisk, speed-boost",51,generation-ix,120,medium-slow,yellow,False,False
+956,espathra,95,60,60,101,60,105,psychic,,19,900,"opportunist, frisk, speed-boost",168,generation-ix,60,medium-slow,yellow,False,False
+957,tinkatink,50,45,45,35,64,58,fairy,steel,4,89,"mold-breaker, own-tempo, pickpocket",59,generation-ix,190,medium-slow,pink,False,False
+958,tinkatuff,65,55,55,45,82,78,fairy,steel,7,591,"mold-breaker, own-tempo, pickpocket",133,generation-ix,90,medium-slow,pink,False,False
+959,tinkaton,85,75,77,70,105,94,fairy,steel,7,1128,"mold-breaker, own-tempo, pickpocket",253,generation-ix,45,medium-slow,pink,False,False
+960,wiglett,10,55,25,35,25,95,water,,12,18,"gooey, rattled, sand-veil",49,generation-ix,255,medium,white,False,False
+961,wugtrio,35,100,50,50,70,120,water,,12,54,"gooey, rattled, sand-veil",149,generation-ix,50,medium,red,False,False
+962,bombirdier,70,103,85,60,85,82,flying,dark,15,429,"big-pecks, keen-eye, rocky-payload",243,generation-ix,25,slow,white,False,False
+963,finizen,70,45,40,45,40,75,water,,13,602,"water-veil, water-veil",63,generation-ix,200,slow,blue,False,False
+964,palafin-zero,100,70,72,53,62,100,water,,13,602,"zero-to-hero, zero-to-hero",160,generation-ix,45,slow,blue,False,False
+965,varoom,45,70,63,30,45,47,steel,poison,10,350,"overcoat, slow-start",60,generation-ix,190,medium,gray,False,False
+966,revavroom,80,119,90,54,67,90,steel,poison,18,1200,"overcoat, filter",175,generation-ix,75,medium,gray,False,False
+967,cyclizar,70,95,65,85,65,121,dragon,normal,16,630,"shed-skin, regenerator",175,generation-ix,190,medium-slow,green,False,False
+968,orthworm,70,85,145,60,55,65,steel,,25,3100,"earth-eater, sand-veil",240,generation-ix,25,slow,pink,False,False
+969,glimmet,48,35,42,105,60,60,rock,poison,7,80,"toxic-debris, corrosion",70,generation-ix,70,medium-slow,blue,False,False
+970,glimmora,83,55,90,130,81,86,rock,poison,15,450,"toxic-debris, corrosion",184,generation-ix,25,medium-slow,blue,False,False
+971,greavard,50,61,60,30,55,34,ghost,,6,350,"pickup, fluffy",58,generation-ix,120,medium-slow,white,False,False
+972,houndstone,72,101,100,50,97,68,ghost,,20,150,"sand-rush, fluffy",171,generation-ix,60,medium-slow,white,False,False
+973,flamigo,82,115,74,75,64,90,flying,fighting,16,370,"scrappy, tangled-feet, costar",175,generation-ix,100,medium-slow,pink,False,False
+974,cetoddle,108,68,45,30,40,43,ice,,12,450,"thick-fat, snow-cloak, sheer-force",67,generation-ix,150,medium-slow,white,False,False
+975,cetitan,170,113,65,45,55,73,ice,,45,7000,"thick-fat, slush-rush, sheer-force",182,generation-ix,50,medium-slow,white,False,False
+976,veluza,90,102,73,78,65,70,water,psychic,25,900,"mold-breaker, sharpness",167,generation-ix,100,fast,gray,False,False
+977,dondozo,150,100,115,65,65,35,water,,120,2200,"unaware, oblivious, water-veil",265,generation-ix,25,slow,blue,False,False
+978,tatsugiri-curly,68,50,60,120,95,82,dragon,water,3,80,"commander, storm-drain",166,generation-ix,100,medium-slow,pink,False,False
+979,annihilape,110,115,80,50,90,90,fighting,ghost,12,560,"vital-spirit, inner-focus, defiant",268,generation-ix,45,medium,gray,False,False
+980,clodsire,130,75,60,45,100,20,poison,ground,18,2230,"poison-point, water-absorb, unaware",151,generation-ix,90,medium,brown,False,False
+981,farigiraf,120,90,70,110,70,60,normal,psychic,32,1600,"cud-chew, armor-tail, sap-sipper",260,generation-ix,45,medium,brown,False,False
+982,dudunsparce-two-segment,125,100,80,85,75,55,normal,,36,392,"serene-grace, run-away, rattled",182,generation-ix,45,medium,yellow,False,False
+983,kingambit,100,135,120,60,85,50,dark,steel,20,1200,"defiant, supreme-overlord, pressure",275,generation-ix,25,medium,black,False,False
+984,great-tusk,115,131,131,53,53,87,ground,fighting,22,3200,protosynthesis,285,generation-ix,30,slow,purple,False,False
+985,scream-tail,115,65,99,65,115,111,fairy,psychic,12,80,protosynthesis,285,generation-ix,50,slow,pink,False,False
+986,brute-bonnet,111,127,99,79,99,55,grass,dark,12,210,protosynthesis,285,generation-ix,50,slow,gray,False,False
+987,flutter-mane,55,55,55,135,135,135,ghost,fairy,14,40,protosynthesis,285,generation-ix,30,slow,gray,False,False
+988,slither-wing,85,135,79,85,105,81,bug,fighting,32,920,protosynthesis,285,generation-ix,30,slow,red,False,False
+989,sandy-shocks,85,81,97,121,85,101,electric,ground,23,600,protosynthesis,285,generation-ix,30,slow,gray,False,False
+990,iron-treads,90,112,120,72,70,106,ground,steel,9,2400,quark-drive,285,generation-ix,30,slow,gray,False,False
+991,iron-bundle,56,80,114,124,60,136,ice,water,6,110,quark-drive,285,generation-ix,50,slow,red,False,False
+992,iron-hands,154,140,108,50,68,50,fighting,electric,18,3807,quark-drive,285,generation-ix,50,slow,gray,False,False
+993,iron-jugulis,94,80,86,122,80,108,dark,flying,13,1110,quark-drive,285,generation-ix,30,slow,blue,False,False
+994,iron-moth,80,70,60,140,110,110,fire,poison,12,360,quark-drive,285,generation-ix,30,slow,yellow,False,False
+995,iron-thorns,100,134,110,70,84,72,rock,electric,16,3030,quark-drive,285,generation-ix,30,slow,green,False,False
+996,frigibax,65,75,45,35,45,55,dragon,ice,5,170,"thermal-exchange, ice-body",64,generation-ix,45,slow,gray,False,False
+997,arctibax,90,95,66,45,65,62,dragon,ice,8,300,"thermal-exchange, ice-body",148,generation-ix,25,slow,gray,False,False
+998,baxcalibur,115,145,92,75,86,87,dragon,ice,21,2100,"thermal-exchange, ice-body",300,generation-ix,10,slow,gray,False,False
+999,gimmighoul,45,30,70,75,70,10,ghost,,3,50,rattled,60,generation-ix,45,slow,brown,False,False
+1000,gholdengo,87,60,95,133,91,84,steel,ghost,12,300,good-as-gold,275,generation-ix,45,slow,yellow,False,False
+1001,wo-chien,85,85,100,95,135,70,dark,grass,15,742,tablets-of-ruin,285,generation-ix,6,slow,brown,True,False
+1002,chien-pao,80,120,80,90,65,135,dark,ice,19,1522,sword-of-ruin,285,generation-ix,6,slow,white,True,False
+1003,ting-lu,155,110,125,55,80,45,dark,ground,27,6997,vessel-of-ruin,285,generation-ix,6,slow,brown,True,False
+1004,chi-yu,55,80,80,135,120,100,dark,fire,4,49,beads-of-ruin,285,generation-ix,6,slow,red,True,False
+1005,roaring-moon,105,139,71,55,101,119,dragon,dark,20,3800,protosynthesis,295,generation-ix,10,slow,green,False,False
+1006,iron-valiant,74,130,90,120,60,116,fairy,fighting,14,350,quark-drive,295,generation-ix,10,slow,white,False,False
+1007,koraidon,100,135,115,85,100,135,fighting,dragon,25,3030,orichalcum-pulse,335,generation-ix,3,slow,red,True,False
+1008,miraidon,100,85,100,135,115,135,electric,dragon,35,2400,hadron-engine,335,generation-ix,3,slow,blue,True,False
+1009,walking-wake,99,83,91,125,83,109,water,dragon,35,2800,protosynthesis,295,generation-ix,5,slow,blue,False,False
+1010,iron-leaves,90,130,88,70,108,104,grass,psychic,15,1250,quark-drive,295,generation-ix,5,slow,green,False,False
+1011,dipplin,80,80,110,95,80,40,grass,dragon,4,97,"supersweet-syrup, gluttony, sticky-hold",170,generation-ix,45,slow,green,False,False
+1012,poltchageist,40,45,45,74,54,50,grass,ghost,1,11,"hospitality, heatproof",62,generation-ix,120,slow,green,False,False
+1013,sinistcha,71,60,106,121,80,70,grass,ghost,2,22,"hospitality, heatproof",178,generation-ix,60,slow,green,False,False
+1014,okidogi,88,128,115,58,86,80,poison,fighting,18,922,"toxic-chain, guard-dog",278,generation-ix,3,slow,black,True,False
+1015,munkidori,88,75,66,130,90,106,poison,psychic,10,122,"toxic-chain, frisk",278,generation-ix,3,slow,black,True,False
+1016,fezandipiti,88,91,82,70,125,99,poison,fairy,14,301,"toxic-chain, technician",278,generation-ix,3,slow,black,True,False
+1017,ogerpon,80,120,84,60,96,110,grass,,12,398,defiant,275,generation-ix,5,slow,green,True,False
+1018,archaludon,90,105,130,125,65,85,steel,dragon,20,600,"stamina, sturdy, stalwart",300,generation-ix,10,medium,white,False,False
+1019,hydrapple,106,80,110,120,80,44,grass,dragon,18,930,"supersweet-syrup, regenerator, sticky-hold",270,generation-ix,10,slow-then-very-fast,green,False,False
+1020,gouging-fire,105,115,121,65,93,91,fire,dragon,35,5900,protosynthesis,295,generation-ix,10,slow,brown,False,False
+1021,raging-bolt,125,73,91,137,89,75,electric,dragon,52,4800,protosynthesis,295,generation-ix,10,slow,yellow,False,False
+1022,iron-boulder,90,120,80,68,108,124,rock,psychic,15,1625,quark-drive,295,generation-ix,10,slow,gray,False,False
+1023,iron-crown,90,72,100,122,108,98,steel,psychic,16,1560,quark-drive,295,generation-ix,10,slow,blue,False,False
+1024,terapagos,90,65,85,65,85,60,normal,,2,65,tera-shift,90,generation-ix,255,slow,blue,True,False
+1025,pecharunt,88,88,160,88,88,88,poison,ghost,3,3,poison-puppeteer,300,generation-ix,3,slow,purple,False,True
