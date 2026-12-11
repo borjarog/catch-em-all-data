@@ -58,8 +58,8 @@ Alongside classification, we also apply **unsupervised learning** to explore Pok
 ---
 
 ## 📈 Key Results
-- **Stats-only models** reached ROC-AUC ≈ **0.92**, proving that legendaries are statistically distinct.  
-- Adding **game-design variables** (capture rate, base experience) yields ROC-AUC > **0.97**, but introduces **data leakage**.  
+- **Models without game-design variables** (battle stats, height, weight and growth rate) reached ROC-AUC **0.96–0.98** on the test set (205 Pokémon, 14 legendaries), showing that legendaries are statistically distinct.  
+- Adding **game-design variables** (capture rate, base experience) pushes ROC-AUC to **0.97–1.00** and XGBoost's F1 for legendaries from **0.61 to 0.89**, but introduces **data leakage**.  
 - SHAP analysis confirmed that **Speed, HP, and Special Attack** are the most influential battle stats for distinguishing legendaries.  
 - PCA + clustering showed that legendaries often appear on the **edges of stat space**, while mythicals blend more into regular Pokémon clusters.  
 
